@@ -144,21 +144,25 @@
           <article class="card projectCard">
             <div class="projectTop">
               <div>
-                <span class="projectType">Nearing release</span>
+                <span class="projectType">In testing · nearing release</span>
                 <h3>Scripture Memory Stars (SMS)</h3>
-                <p class="muted">React Native / Expo · FastAPI · PostgreSQL / pgvector · Redis / Celery · Docker · OpenAI</p>
+                <p class="muted">React Native / Expo · TypeScript · FastAPI · PostgreSQL / pgvector · Redis / Celery · OpenAI</p>
+              </div>
+              <div class="projectLinks">
+                <a class="demoLink" href="./scripture-memory-stars.html">View case study</a>
+                <a class="demoLink secondary smsVideoLink" href="#" aria-disabled="true" title="Add the YouTube URL before publishing">Watch demo</a>
               </div>
             </div>
-            <p class="projectSummary">A scripture memorisation product with structured practice, progress logic and AI-assisted scripture retrieval features.</p>
+            <p class="projectSummary">A personal mobile-first project that grew into a full-stack learning product and gave me practical experience with backend engineering, semantic search, RAG, speech-to-text and deployment.</p>
             <ul class="list compactList">
-              <li>Built memorisation and practice flows with multiple drill types, difficulty levels, random verse selection and scoring logic.</li>
-              <li>Implemented FastAPI backend services with PostgreSQL / pgvector, Docker, Redis / Celery and automated backend tests.</li>
-              <li>Added semantic verse search using embeddings and pgvector, with grounded RAG-style retrieval for scripture references.</li>
-              <li>Integrated REVA Bible reference search with a pgvector-backed cache so relevant scripture references can be retrieved and reused efficiently.</li>
-              <li>Implemented OpenAI-backed helper endpoints in the backend while keeping deterministic scoring and core practice logic separate from generated output.</li>
+              <li>Built React Native / Expo practice flows, learner profiles, scoring, progress and voice-recitation features.</li>
+              <li>Developed a FastAPI backend with PostgreSQL, SQLAlchemy, Alembic, Redis / Celery and background jobs.</li>
+              <li>Implemented semantic search and a hybrid RAG pipeline using embeddings, pgvector, lexical retrieval, RRF and grounding checks.</li>
+              <li>Added Whisper-based speech-to-text, privacy controls, secure authentication and a companion Next.js web application.</li>
+              <li>Containerised the local stack with Docker and deployed hosted services with Railway; Android builds are produced with Expo EAS.</li>
             </ul>
             <div class="tags">
-              <span class="tag">React Native / Expo</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">pgvector</span><span class="tag">OpenAI API</span><span class="tag">Embeddings</span><span class="tag">RAG</span><span class="tag">Semantic Search</span><span class="tag">REVA Bible Search</span><span class="tag">Redis / Celery</span><span class="tag">Docker</span>
+              <span class="tag">React Native / Expo</span><span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">SQLAlchemy</span><span class="tag">Alembic</span><span class="tag">pgvector</span><span class="tag">OpenAI API</span><span class="tag">Embeddings</span><span class="tag">RAG</span><span class="tag">Whisper</span><span class="tag">Redis / Celery</span><span class="tag">Next.js</span><span class="tag">Docker</span><span class="tag">Railway</span><span class="tag">Expo EAS</span>
             </div>
           </article>
 
@@ -282,5 +286,10 @@
     </section>
   </main>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script>
+    document.querySelectorAll('.smsVideoLink[aria-disabled="true"]').forEach(function(link){
+      link.addEventListener('click', function(event){ event.preventDefault(); });
+    });
+  </script>
 </body>
 </html>

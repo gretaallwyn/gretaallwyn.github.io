@@ -420,3 +420,58 @@ html,body{height:100%}
     min-height:118px;
   }
 }
+
+/* Scripture Memory Stars case study */
+.caseStudyPage{padding-top:34px}
+.caseHero{
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);
+  gap:22px;
+  align-items:stretch;
+  margin-bottom:26px;
+}
+.caseHeroCopy,.smsBrandCard{
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.02));
+  box-shadow:var(--shadow);
+}
+.caseHeroCopy{padding:30px}
+.caseLead{font-size:1.08rem;color:var(--muted);max-width:760px}
+.smsBrandCard{
+  min-height:280px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:28px;
+  background:
+    radial-gradient(420px 260px at 50% 40%,rgba(124,156,255,.18),transparent 65%),
+    radial-gradient(340px 240px at 45% 65%,rgba(77,227,193,.08),transparent 65%),
+    rgba(255,255,255,.025);
+}
+.smsBrandCard img{width:100%;max-width:470px;height:auto;display:block;object-fit:contain}
+.caseCopy{max-width:900px}
+.caseCopy p:last-child{margin-bottom:0}
+.factsGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.factCard{border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:14px;padding:14px;display:grid;gap:5px}
+.factCard strong{font-size:.9rem;color:var(--accent2);text-transform:uppercase;letter-spacing:.05em}
+.factCard span{color:var(--muted)}
+.caseTags{margin-top:18px}
+.videoShell{position:relative;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:rgba(255,255,255,.025)}
+.videoShell iframe{width:100%;height:100%;border:0;display:block}
+.videoPlaceholder{display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;background:linear-gradient(135deg,rgba(124,156,255,.10),rgba(77,227,193,.05))}
+.videoPlaceholder strong{display:block;font-size:1.25rem;margin-bottom:8px}
+.caseFeatureGrid{margin-top:10px}
+.caseFooterCta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center;text-align:center;margin:28px 0 0;padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:rgba(255,255,255,.03)}
+.caseFooterCta p{width:100%;font-weight:650;margin-bottom:4px}
+.smsVideoLink[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+
+@media (max-width:920px){
+  .caseHero{grid-template-columns:1fr}
+  .smsBrandCard{min-height:220px}
+  .factsGrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .caseHeroCopy{padding:22px}
+  .factsGrid{grid-template-columns:1fr}
+}

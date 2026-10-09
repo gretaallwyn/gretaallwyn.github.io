@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Scripture Memory Stars | Greta Allwyn</title>
+  <meta name="description" content="Case study for Scripture Memory Stars, a React Native / Expo learning application with FastAPI, PostgreSQL, RAG, semantic search and voice-recitation features." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="./index.html"><span class="dot" aria-hidden="true"></span><span>Greta Allwyn</span></a>
+        <nav aria-label="Case study navigation">
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#engineering">Engineering</a></li>
+            <li><a href="#ai">AI / RAG</a></li>
+            <li><a href="#learning">What I learned</a></li>
+            <li><a href="./index.html#projects">Back to portfolio</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap caseStudyPage">
+    <section class="caseHero">
+      <div class="caseHeroCopy">
+        <span class="eyebrow">Independent product · In testing</span>
+        <h1 class="title">Scripture Memory Stars</h1>
+        <p class="caseLead">A mobile-first Scripture memorisation project that grew into a practical full-stack application and a structured way for me to learn backend engineering, AI-assisted search, RAG, speech-to-text and production deployment.</p>
+        <div class="ctaRow">
+          <a class="btn primary" href="#video">Watch project demo</a>
+          <a class="btn smsVideoLink" href="#" aria-disabled="true" title="Add the YouTube URL before publishing">Open on YouTube</a>
+          <a class="btn" href="./index.html#independent-projects">Back to projects</a>
+        </div>
+      </div>
+      <div class="smsBrandCard" aria-label="Scripture Memory Stars logo">
+        <img src="./sms-logo.png" alt="Scripture Memory Stars" />
+      </div>
+    </section>
+
+    <section id="overview" class="section">
+      <div class="sectionHead">
+        <div><span class="eyebrow">Why I built it</span><h2>Learning through a real product</h2></div>
+      </div>
+      <div class="sectionBody caseCopy">
+        <p>I enjoy mobile application development because it combines software engineering with a very direct user experience. I started Scripture Memory Stars from that mobile perspective, using React Native and Expo to build a practical learning experience rather than a technology demonstration.</p>
+        <p>As the product developed, I deliberately used it to move beyond the mobile client. Features needed authentication, persistent data, background processing, semantic search, voice processing and deployment, so I learned and applied the technologies needed to support those requirements.</p>
+        <p>The project has therefore become both a working application and a record of how I have expanded my skills from React Native into full-stack and AI-enabled product development. I do not present myself as a specialist in every technology used here; the value of the project is that I have implemented them together and understand how the different layers interact.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sectionHead">
+        <div><span class="eyebrow">At a glance</span><h2>Role, focus and technology</h2></div>
+      </div>
+      <div class="sectionBody">
+        <div class="factsGrid">
+          <div class="factCard"><strong>Role</strong><span>Independent developer</span></div>
+          <div class="factCard"><strong>Primary focus</strong><span>React Native / Expo mobile development</span></div>
+          <div class="factCard"><strong>Expanded into</strong><span>Backend, data, AI/RAG, web and deployment</span></div>
+          <div class="factCard"><strong>Current stage</strong><span>Testing and release hardening</span></div>
+        </div>
+        <div class="tags caseTags">
+          <span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">TypeScript</span><span class="tag">Redux Toolkit</span><span class="tag">React Navigation</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">REST APIs</span><span class="tag">PostgreSQL</span><span class="tag">SQLAlchemy</span><span class="tag">Alembic</span><span class="tag">pgvector</span><span class="tag">OpenAI API</span><span class="tag">RAG</span><span class="tag">Embeddings</span><span class="tag">Whisper</span><span class="tag">Redis</span><span class="tag">Celery</span><span class="tag">Next.js</span><span class="tag">Docker</span><span class="tag">Railway</span><span class="tag">Expo EAS</span><span class="tag">pytest</span><span class="tag">Jest</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="video" class="section">
+      <div class="sectionHead">
+        <div><span class="eyebrow">Project walkthrough</span><h2>Video demo</h2></div>
+        <p class="sectionIntro">The page is ready for a YouTube embed. Replace the placeholder video ID when the demo is uploaded.</p>
+      </div>
+      <div class="sectionBody">
+        <!-- Replace YOUR_YOUTUBE_VIDEO_ID in both the iframe src and YouTube link once the video is uploaded. -->
+        <div class="videoShell videoPlaceholder">
+          <div>
+            <strong>Video demo will appear here</strong>
+            <p class="muted">Upload the demo to YouTube as Public or Unlisted, then replace the placeholder URL in this page.</p>
+          </div>
+        </div>
+        <div class="ctaRow">
+          <a class="btn primary smsVideoLink" href="#" aria-disabled="true" title="Add the YouTube URL before publishing">Watch on YouTube</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="engineering" class="section">
+      <div class="sectionHead">
+        <div><span class="eyebrow">What I developed</span><h2>From mobile UI to the full application stack</h2></div>
+      </div>
+      <div class="sectionBody">
+        <div class="grid2">
+          <article class="card"><h3>Mobile application</h3><p class="muted">Built the React Native / Expo client in TypeScript with typed navigation, learner profiles, practice sessions, scoring, progress, secure token storage and native capabilities including audio recording.</p></article>
+          <article class="card"><h3>Learning workflows</h3><p class="muted">Implemented practice modes including Fill in the Blanks, Jumbled Phrases, Where Does It Live?, Book Order, Echo / recitation and Voice Recitation, with difficulty, hints, scoring and progress logic.</p></article>
+          <article class="card"><h3>Backend APIs</h3><p class="muted">Built and integrated FastAPI services using Pydantic, SQLAlchemy and PostgreSQL, with modular routes, services, schemas, validation, error handling and environment configuration.</p></article>
+          <article class="card"><h3>Database and migrations</h3><p class="muted">Worked with PostgreSQL relational models, SQLAlchemy ORM and Alembic migrations for accounts, learner profiles, practice history, verses, consent, security data, engagement and AI/search-related data.</p></article>
+          <article class="card"><h3>Authentication and privacy</h3><p class="muted">Implemented email/password authentication, short-lived JWT access tokens, rotating refresh tokens, token revocation, SecureStore, account controls and explicit privacy choices for optional AI and voice processing.</p></article>
+          <article class="card"><h3>Background processing</h3><p class="muted">Used Redis and Celery for tasks such as transactional email, verse indexing, retryable jobs and scheduled maintenance rather than keeping non-interactive work in API request paths.</p></article>
+          <article class="card"><h3>Offline resilience</h3><p class="muted">Queued failed practice-session submissions in AsyncStorage and retried them after login and when the app returns to the foreground. Client session IDs support server-side idempotency.</p></article>
+          <article class="card"><h3>Web companion</h3><p class="muted">Developed a Next.js / React / TypeScript companion application for account, learner and progress management, alongside legal and account-support pages.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai" class="section">
+      <div class="sectionHead">
+        <div><span class="eyebrow">AI, search and voice</span><h2>Using AI as part of the product, not as the product</h2></div>
+      </div>
+      <div class="sectionBody caseCopy">
+        <p>I used pretrained OpenAI services rather than training a model myself. My focus has been application integration: deciding where AI is useful, retrieving relevant evidence, validating generated output and keeping deterministic product logic separate from generated content.</p>
+        <div class="grid2 caseFeatureGrid">
+          <article class="card"><h3>Semantic Scripture search</h3><p class="muted">Implemented natural-language search using embeddings and pgvector so queries can be matched conceptually rather than relying only on exact keyword matches.</p></article>
+          <article class="card"><h3>Hybrid RAG</h3><p class="muted">Combined vector retrieval, lexical and domain-specific retrieval, Reciprocal Rank Fusion and reranking before passing relevant Scripture context to the LLM.</p></article>
+          <article class="card"><h3>Grounding checks</h3><p class="muted">Added deterministic checks for unsupported Scripture quotations and references so the application does not simply trust every generated response.</p></article>
+          <article class="card"><h3>Voice Recitation</h3><p class="muted">Connected mobile audio recording to backend file validation, speech-to-text processing and custom comparison logic to provide recitation feedback.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sectionHead">
+        <div><span class="eyebrow">Delivery</span><h2>Testing and deployment</h2></div>
+      </div>
+      <div class="sectionBody caseCopy">
+        <p>I containerised the local backend stack with Docker / Docker Compose, including FastAPI, PostgreSQL / pgvector, Redis and Celery services. Hosted backend and web services are deployed through Railway, while Android builds and release workflows use Expo EAS.</p>
+        <p>The codebase also contains automated backend and frontend tests using pytest and Jest. I use these tests for important authentication, scoring, RAG, privacy and application behaviour, while continuing to add coverage as the product evolves.</p>
+      </div>
+    </section>
+
+    <section id="learning" class="section">
+      <div class="sectionHead">
+        <div><span class="eyebrow">What I learned</span><h2>Growing beyond the mobile-client layer</h2></div>
+      </div>
+      <div class="sectionBody caseCopy">
+        <p>React Native remains the area I am most experienced in and most interested in. Scripture Memory Stars helped me broaden that experience by following features beyond the screen: through API contracts, authentication, validation, relational data, background processing, AI/search services, testing and deployment.</p>
+        <p>I learned several of the newer technologies in this project because the product gave me a real reason to use them. That approach suits me: I understand new tools best when I can connect them to a practical problem, implement them, test the result and refine the solution when something does not behave as expected.</p>
+        <p>The project has strengthened my interest in the intersection of <strong>mobile development, full-stack engineering and practical AI integration</strong>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sectionHead">
+        <div><span class="eyebrow">Project summary</span><h2>How I like to build and grow</h2></div>
+      </div>
+      <div class="sectionBody caseCopy">
+        <p>The project reflects the way I like to develop: starting with a real problem, learning the technologies needed to solve it, and improving the application as my understanding grows.</p>
+        <p>It has strengthened my interest in continuing to build <strong>mobile-first products with solid full-stack foundations and practical, responsible use of AI</strong>.</p>
+        <p>Most importantly, this project reinforced what I enjoy most about software development — building useful mobile experiences, learning continuously, and being willing to move beyond familiar technologies when the product requires it.</p>
+      </div>
+    </section>
+
+    <div class="caseFooterCta">
+      <p>Interested in discussing the project or my React Native / full-stack experience?</p>
+      <a class="btn primary" href="./index.html#contact">Contact me</a>
+      <a class="btn" href="./index.html">Back to portfolio</a>
+    </div>
+  </main>
+
+  <script>
+    document.querySelectorAll('.smsVideoLink[aria-disabled="true"]').forEach(function(link){
+      link.addEventListener('click', function(event){ event.preventDefault(); });
+    });
+  </script>
+</body>
+</html>

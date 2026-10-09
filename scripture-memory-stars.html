@@ -6,6 +6,46 @@
   <title>Scripture Memory Stars | Greta Allwyn</title>
   <meta name="description" content="Case study for Scripture Memory Stars, a React Native / Expo learning application with FastAPI, PostgreSQL, RAG, semantic search and voice-recitation features." />
   <link rel="stylesheet" href="./styles.css" />
+  <style>
+    /* Critical case-study layout kept here as a fallback for GitHub Pages/cache updates. */
+    .caseStudyPage{
+      padding-top:42px !important;
+      padding-bottom:96px !important;
+      overflow-x:hidden;
+    }
+    .caseHero{
+      display:grid;
+      grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);
+      gap:22px;
+      align-items:stretch;
+      margin-bottom:30px;
+    }
+    .caseHero > *{min-width:0;}
+    .smsBrandCard{
+      min-width:0;
+      overflow:hidden;
+    }
+    .smsBrandCard img{
+      display:block;
+      width:100%;
+      max-width:360px;
+      height:auto;
+      margin:0 auto;
+      object-fit:contain;
+    }
+    .caseFooterCta{
+      margin-top:32px !important;
+      margin-bottom:10px !important;
+    }
+    @media (max-width:920px){
+      .caseHero{grid-template-columns:1fr;}
+      .smsBrandCard img{max-width:420px;}
+    }
+    @media (max-width:560px){
+      .caseStudyPage{padding-top:28px !important;padding-bottom:72px !important;}
+      .smsBrandCard img{max-width:320px;}
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -38,7 +78,7 @@
         </div>
       </div>
       <div class="smsBrandCard" aria-label="Scripture Memory Stars logo">
-        <img src="./sms-logo.png" alt="Scripture Memory Stars" />
+        <img src="./sms-logo.png" alt="Scripture Memory Stars" width="360" height="120" />
       </div>
     </section>
 

@@ -1,27 +1,16 @@
-# gretaallwyn.github.io
+# Greta Allwyn · React Native Developer
 
-Portfolio of Greta Allwyn, React Native Developer - Full Stack
+Personal portfolio: https://gretaallwyn.github.io
 
-## Scripture Memory Stars case study
+React Native developer shipping production iOS and Android apps,
+with full-stack experience across Ruby on Rails, GraphQL and FastAPI.
 
-A dedicated case-study page is available at `scripture-memory-stars.html` and is linked from the Scripture Memory Stars project card.
+## Projects
+- **MaintiMizer Mobile**: mobile front end for an enterprise maintenance (CMMS / EAM) platform. Live on the App Store and Google Play.
+- **LoungeLinked**: full-stack airport lounge pass app (React Native, Rails, GraphQL, Stripe, DragonPass API). Pre-launch.
+- **Scripture Memory Stars**: my own Bible memory app, designed and built end to end (React Native, FastAPI, PostgreSQL). Live on the App Store and Google Play.
 
-### Add the project YouTube video
+Each project page includes a short demo video.
 
-When the demo is uploaded to YouTube, replace the disabled placeholder links (`class="smsVideoLink"`) with the final YouTube URL.
-
-For an embedded player, replace the placeholder block in `scripture-memory-stars.html` under the `#video` section with:
-
-```html
-<div class="videoShell">
-  <iframe
-    src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
-    title="Scripture Memory Stars project demo"
-    loading="lazy"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-</div>
-```
-
-Then change each disabled video link to the final YouTube URL and remove `aria-disabled="true"`.
+## Contact
+See the contact section on the site, or download my CV from the home page.

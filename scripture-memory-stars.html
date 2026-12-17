@@ -3,62 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Scripture Memory Stars | Greta Allwyn</title>
-  <meta name="description" content="Case study for Scripture Memory Stars, a React Native / Expo learning application with FastAPI, PostgreSQL, RAG, semantic search and voice-recitation features." />
+  <title>Scripture Memory Stars — Case Study | Greta Allwyn</title>
+  <meta name="description" content="Scripture Memory Stars: a Bible-memory app for iOS and Android that I designed, built and released end to end, with a FastAPI backend, AI search, 29 Bible languages and a Tamil audio Bible." />
   <link rel="stylesheet" href="./styles.css" />
-  <style>
-    /* Critical case-study layout kept here as a fallback for GitHub Pages/cache updates. */
-    .caseStudyPage{
-      padding-top:42px !important;
-      padding-bottom:96px !important;
-      overflow-x:hidden;
-    }
-    .caseHero{
-      display:grid;
-      grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);
-      gap:22px;
-      align-items:stretch;
-      margin-bottom:30px;
-    }
-    .caseHero > *{min-width:0;}
-    .smsBrandCard{
-      min-width:0;
-      overflow:hidden;
-    }
-    .smsBrandCard img{
-      display:block;
-      width:100%;
-      max-width:360px;
-      height:auto;
-      margin:0 auto;
-      object-fit:contain;
-    }
-    .caseFooterCta{
-      margin-top:32px !important;
-      margin-bottom:10px !important;
-    }
-    @media (max-width:920px){
-      .caseHero{grid-template-columns:1fr;}
-      .smsBrandCard img{max-width:420px;}
-    }
-    @media (max-width:560px){
-      .caseStudyPage{padding-top:28px !important;padding-bottom:72px !important;}
-      .smsBrandCard img{max-width:320px;}
-    }
-  </style>
 </head>
 <body>
   <header>
     <div class="wrap">
       <div class="nav">
-        <a class="brand" href="./index.html"><span class="dot" aria-hidden="true"></span><span>Greta Allwyn</span></a>
-        <nav aria-label="Case study navigation">
+        <div class="brand"><span class="dot" aria-hidden="true"></span><span>Greta Allwyn</span></div>
+        <nav aria-label="Primary">
           <ul>
-            <li><a href="#overview">Overview</a></li>
-            <li><a href="#engineering">Engineering</a></li>
-            <li><a href="#ai">AI / RAG</a></li>
-            <li><a href="#learning">What I learned</a></li>
-            <li><a href="./index.html#projects">Back to portfolio</a></li>
+            <li><a href="./index.html#projects">Projects</a></li>
+            <li><a href="./index.html#experience">Experience</a></li>
+            <li><a href="./index.html#contact">Contact</a></li>
           </ul>
         </nav>
       </div>
@@ -66,145 +24,258 @@
   </header>
 
   <main class="wrap caseStudyPage">
-    <section class="caseHero">
+
+    <section class="caseHero" aria-label="Overview">
       <div class="caseHeroCopy">
-        <span class="eyebrow">Independent product · In testing</span>
-        <h1 class="title">Scripture Memory Stars</h1>
-        <p class="caseLead">A mobile-first Scripture memorisation project that grew into a practical full-stack application and a structured way for me to learn backend engineering, AI-assisted search, RAG, speech-to-text and production deployment.</p>
+        <span class="eyebrow">My own product · Live on the App Store and Google Play</span>
+        <h1>Scripture Memory Stars</h1>
+        <p class="caseLead">
+          A Bible-memory app for children and families. Short, playful activities help people learn
+          verses by heart, and the whole Bible can be read and listened to in 29 languages. I designed,
+          built, released and run every part of it: the mobile app, the backend, the AI features, the
+          data pipeline and the store listings.
+        </p>
         <div class="ctaRow">
-          <a class="btn primary" href="#video">Watch project demo</a>
-          <a class="btn smsVideoLink" href="#" aria-disabled="true" title="Add the YouTube URL before publishing">Open on YouTube</a>
-          <a class="btn" href="./index.html#independent-projects">Back to projects</a>
+          <a class="btn primary" href="#demo">Watch the demo</a>
+          <a class="btn" href="https://apps.apple.com/us/app/scripture-memory-stars/id6828568798" target="_blank" rel="noopener noreferrer">App Store</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.gretaallwyn.scripturememorystars" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a class="btn" href="https://scripturememorystars.appstarnestlabs.com" target="_blank" rel="noopener noreferrer">Website</a>
         </div>
       </div>
-      <div class="smsBrandCard" aria-label="Scripture Memory Stars logo">
-        <img src="./sms-logo.png" alt="Scripture Memory Stars" width="360" height="120" />
-      </div>
+      <aside class="smsBrandCard" aria-label="Logo">
+        <img src="./sms-logo.png" alt="Scripture Memory Stars logo" />
+      </aside>
     </section>
 
-    <section id="overview" class="section">
-      <div class="sectionHead">
-        <div><span class="eyebrow">Why I built it</span><h2>Learning through a real product</h2></div>
-      </div>
-      <div class="sectionBody caseCopy">
-        <p>I enjoy mobile application development because it combines software engineering with a very direct user experience. I started Scripture Memory Stars from that mobile perspective, using React Native and Expo to build a practical learning experience rather than a technology demonstration.</p>
-        <p>As the product developed, I deliberately used it to move beyond the mobile client. Features needed authentication, persistent data, background processing, semantic search, voice processing and deployment, so I learned and applied the technologies needed to support those requirements.</p>
-        <p>The project has therefore become both a working application and a record of how I have expanded my skills from React Native into full-stack and AI-enabled product development. I do not present myself as a specialist in every technology used here; the value of the project is that I have implemented them together and understand how the different layers interact.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="sectionHead">
-        <div><span class="eyebrow">At a glance</span><h2>Role, focus and technology</h2></div>
-      </div>
-      <div class="sectionBody">
-        <div class="factsGrid">
-          <div class="factCard"><strong>Role</strong><span>Independent developer</span></div>
-          <div class="factCard"><strong>Primary focus</strong><span>React Native / Expo mobile development</span></div>
-          <div class="factCard"><strong>Expanded into</strong><span>Backend, data, AI/RAG, web and deployment</span></div>
-          <div class="factCard"><strong>Current stage</strong><span>Testing and release hardening</span></div>
-        </div>
-        <div class="tags caseTags">
-          <span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">TypeScript</span><span class="tag">Redux Toolkit</span><span class="tag">React Navigation</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">REST APIs</span><span class="tag">PostgreSQL</span><span class="tag">SQLAlchemy</span><span class="tag">Alembic</span><span class="tag">pgvector</span><span class="tag">OpenAI API</span><span class="tag">RAG</span><span class="tag">Embeddings</span><span class="tag">Whisper</span><span class="tag">Redis</span><span class="tag">Celery</span><span class="tag">Next.js</span><span class="tag">Docker</span><span class="tag">Railway</span><span class="tag">Expo EAS</span><span class="tag">pytest</span><span class="tag">Jest</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="video" class="section">
-      <div class="sectionHead">
-        <div><span class="eyebrow">Project walkthrough</span><h2>Video demo</h2></div>
-        <p class="sectionIntro">The page is ready for a YouTube embed. Replace the placeholder video ID when the demo is uploaded.</p>
-      </div>
-      <div class="sectionBody">
-        <!-- Replace YOUR_YOUTUBE_VIDEO_ID in both the iframe src and YouTube link once the video is uploaded. -->
-        <div class="videoShell videoPlaceholder">
-          <div>
-            <strong>Video demo will appear here</strong>
-            <p class="muted">Upload the demo to YouTube as Public or Unlisted, then replace the placeholder URL in this page.</p>
-          </div>
-        </div>
-        <div class="ctaRow">
-          <a class="btn primary smsVideoLink" href="#" aria-disabled="true" title="Add the YouTube URL before publishing">Watch on YouTube</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="engineering" class="section">
-      <div class="sectionHead">
-        <div><span class="eyebrow">What I developed</span><h2>From mobile UI to the full application stack</h2></div>
-      </div>
-      <div class="sectionBody">
-        <div class="grid2">
-          <article class="card"><h3>Mobile application</h3><p class="muted">Built the React Native / Expo client in TypeScript with typed navigation, learner profiles, practice sessions, scoring, progress, secure token storage and native capabilities including audio recording.</p></article>
-          <article class="card"><h3>Learning workflows</h3><p class="muted">Implemented practice modes including Fill in the Blanks, Jumbled Phrases, Where Does It Live?, Book Order, Echo / recitation and Voice Recitation, with difficulty, hints, scoring and progress logic.</p></article>
-          <article class="card"><h3>Backend APIs</h3><p class="muted">Built and integrated FastAPI services using Pydantic, SQLAlchemy and PostgreSQL, with modular routes, services, schemas, validation, error handling and environment configuration.</p></article>
-          <article class="card"><h3>Database and migrations</h3><p class="muted">Worked with PostgreSQL relational models, SQLAlchemy ORM and Alembic migrations for accounts, learner profiles, practice history, verses, consent, security data, engagement and AI/search-related data.</p></article>
-          <article class="card"><h3>Authentication and privacy</h3><p class="muted">Implemented email/password authentication, short-lived JWT access tokens, rotating refresh tokens, token revocation, SecureStore, account controls and explicit privacy choices for optional AI and voice processing.</p></article>
-          <article class="card"><h3>Background processing</h3><p class="muted">Used Redis and Celery for tasks such as transactional email, verse indexing, retryable jobs and scheduled maintenance rather than keeping non-interactive work in API request paths.</p></article>
-          <article class="card"><h3>Offline resilience</h3><p class="muted">Queued failed practice-session submissions in AsyncStorage and retried them after login and when the app returns to the foreground. Client session IDs support server-side idempotency.</p></article>
-          <article class="card"><h3>Web companion</h3><p class="muted">Developed a Next.js / React / TypeScript companion application for account, learner and progress management, alongside legal and account-support pages.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="ai" class="section">
-      <div class="sectionHead">
-        <div><span class="eyebrow">AI, search and voice</span><h2>Using AI as part of the product, not as the product</h2></div>
-      </div>
-      <div class="sectionBody caseCopy">
-        <p>I used pretrained OpenAI services rather than training a model myself. My focus has been application integration: deciding where AI is useful, retrieving relevant evidence, validating generated output and keeping deterministic product logic separate from generated content.</p>
-        <div class="grid2 caseFeatureGrid">
-          <article class="card"><h3>Semantic Scripture search</h3><p class="muted">Implemented natural-language search using embeddings and pgvector so queries can be matched conceptually rather than relying only on exact keyword matches.</p></article>
-          <article class="card"><h3>Hybrid RAG</h3><p class="muted">Combined vector retrieval, lexical and domain-specific retrieval, Reciprocal Rank Fusion and reranking before passing relevant Scripture context to the LLM.</p></article>
-          <article class="card"><h3>Grounding checks</h3><p class="muted">Added deterministic checks for unsupported Scripture quotations and references so the application does not simply trust every generated response.</p></article>
-          <article class="card"><h3>Voice Recitation</h3><p class="muted">Connected mobile audio recording to backend file validation, speech-to-text processing and custom comparison logic to provide recitation feedback.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="sectionHead">
-        <div><span class="eyebrow">Delivery</span><h2>Testing and deployment</h2></div>
-      </div>
-      <div class="sectionBody caseCopy">
-        <p>I containerised the local backend stack with Docker / Docker Compose, including FastAPI, PostgreSQL / pgvector, Redis and Celery services. Hosted backend and web services are deployed through Railway, while Android builds and release workflows use Expo EAS.</p>
-        <p>The codebase also contains automated backend and frontend tests using pytest and Jest. I use these tests for important authentication, scoring, RAG, privacy and application behaviour, while continuing to add coverage as the product evolves.</p>
-      </div>
-    </section>
-
-    <section id="learning" class="section">
-      <div class="sectionHead">
-        <div><span class="eyebrow">What I learned</span><h2>Growing beyond the mobile-client layer</h2></div>
-      </div>
-      <div class="sectionBody caseCopy">
-        <p>React Native remains the area I am most experienced in and most interested in. Scripture Memory Stars helped me broaden that experience by following features beyond the screen: through API contracts, authentication, validation, relational data, background processing, AI/search services, testing and deployment.</p>
-        <p>I learned several of the newer technologies in this project because the product gave me a real reason to use them. That approach suits me: I understand new tools best when I can connect them to a practical problem, implement them, test the result and refine the solution when something does not behave as expected.</p>
-        <p>The project has strengthened my interest in the intersection of <strong>mobile development, full-stack engineering and practical AI integration</strong>.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="sectionHead">
-        <div><span class="eyebrow">Project summary</span><h2>How I like to build and grow</h2></div>
-      </div>
-      <div class="sectionBody caseCopy">
-        <p>The project reflects the way I like to develop: starting with a real problem, learning the technologies needed to solve it, and improving the application as my understanding grows.</p>
-        <p>It has strengthened my interest in continuing to build <strong>mobile-first products with solid full-stack foundations and practical, responsible use of AI</strong>.</p>
-        <p>Most importantly, this project reinforced what I enjoy most about software development — building useful mobile experiences, learning continuously, and being willing to move beyond familiar technologies when the product requires it.</p>
-      </div>
-    </section>
-
-    <div class="caseFooterCta">
-      <p>Interested in discussing the project or my React Native / full-stack experience?</p>
-      <a class="btn primary" href="./index.html#contact">Contact me</a>
-      <a class="btn" href="./index.html">Back to portfolio</a>
+    <div class="factsGrid">
+      <div class="factCard"><strong>Role</strong><span>Sole developer, idea to production</span></div>
+      <div class="factCard"><strong>Platforms</strong><span>iOS · Android · web</span></div>
+      <div class="factCard"><strong>Bible languages</strong><span>29</span></div>
+      <div class="factCard"><strong>Status</strong><span>Live; version 1.1.0 in release</span></div>
     </div>
-  </main>
 
-  <script>
-    document.querySelectorAll('.smsVideoLink[aria-disabled="true"]').forEach(function(link){
-      link.addEventListener('click', function(event){ event.preventDefault(); });
-    });
-  </script>
+    <section class="keyBox" aria-label="Key contributions">
+      <h2>Key contributions</h2>
+      <ul>
+        <li><b>Built and released it end to end</b>: product design, React Native app, FastAPI backend, Next.js website, store listings and production support.</li>
+        <li><b>Five learning activities</b> with fair, piece-by-piece marking, progress, Revision and My Pick.</li>
+        <li><b>The Bible in 29 languages</b> through a data pipeline I built, with read-aloud, a second version alongside and offline reading.</li>
+        <li><b>A complete Tamil audio Bible</b> (1,189 chapters) generated with a Python pipeline and served from Cloudflare R2.</li>
+        <li><b>LLM features with guardrails</b>: semantic search, grounded verse explanations and voice recitation, with consent and child-safety controls.</li>
+      </ul>
+    </section>
+
+    <!-- ===================== VIDEO ===================== -->
+    <section id="demo" class="caseSection" aria-label="Demo">
+      <h2>Demo</h2>
+      <div class="videoFrame videoTall">
+        <iframe src="https://www.youtube.com/embed/RKV_H--Wer0?rel=0" title="Scripture Memory Stars demo"
+                allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture"
+                allowfullscreen loading="lazy"></iframe>
+      </div>
+      <p class="demoNote" style="text-align:center"><a href="https://youtube.com/shorts/RKV_H--Wer0" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">Watch on YouTube</a></p>
+    </section>
+
+    <!-- ===================== ORIGIN ===================== -->
+    <section class="caseSection" aria-label="How it started">
+      <h2>How it started</h2>
+      <div class="caseCopy">
+        <p>
+          The idea was simple: learning a Bible verse by heart should feel like a short game, not a chore,
+          and it should work for a child and a grandparent alike. I started from what I know best, a
+          React Native and Expo app with a handful of activities that stored progress on the phone.
+        </p>
+        <p>
+          The product then asked for more than a phone could do alone. Families wanted separate profiles
+          and progress that followed them between devices, which needed accounts and a server. Learners
+          wanted to search by topic or feeling, which needed semantic search. Readers wanted the Bible in
+          their own language, read aloud. Each of those needs became a layer I designed and built
+          myself: a FastAPI backend, PostgreSQL with pgvector, background workers, an AI layer with
+          guardrails, a multilingual Bible data pipeline and an audio pipeline.
+        </p>
+        <p>
+          It is now a live product on both stores, released and supported the same way as my commercial
+          work: planned changes, tested patches, store submissions and production monitoring.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== PRODUCT ===================== -->
+    <section class="caseSection" aria-label="The product">
+      <h2>What the app does</h2>
+      <div class="caseCopy">
+        <ul class="caseList">
+          <li><strong>Five activities, three levels each:</strong> Fill in the Blanks, Jumble Phrases, Echo (say it from memory), Where Does It Live? and Book Order.</li>
+          <li><strong>Fair marking:</strong> every answer is marked piece by piece, so one word out of place costs only that piece.</li>
+          <li><strong>Stars, badges, progress and Revision,</strong> which brings back practised verses weakest first.</li>
+          <li><strong>My Pick:</strong> any verse, passage or whole chapter, practised verse by verse, with a summary at the end.</li>
+          <li><strong>Read the Bible in 29 languages,</strong> with a second version alongside, read-aloud with each verse highlighted, and offline downloads.</li>
+          <li><strong>A Tamil audio Bible</strong> covering all 1,189 chapters, highlighted verse by verse as it plays.</li>
+          <li><strong>Copy a verse</strong> to share it, and a notice in the app when a new version is ready.</li>
+          <li><strong>Family profiles</strong> with parental consent, a Verse Helper that explains a verse, search by topic or feeling, and voice recitation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== ARCHITECTURE ===================== -->
+    <section class="caseSection" aria-label="Architecture">
+      <h2>Architecture</h2>
+      <p class="muted" style="max-width:880px">One API serves the mobile app and the website. Slow or scheduled work runs in background workers, and the audio is served from a CDN, not from the API.</p>
+      <div class="arch" role="img" aria-label="The mobile app and website call the FastAPI backend, which uses PostgreSQL with pgvector, Redis with Celery workers, and OpenAI. Audio is served from Cloudflare R2.">
+        <div class="archRow r3">
+          <div class="archBox client"><strong>Mobile app</strong><span>React Native · Expo · TypeScript · iOS and Android</span></div>
+          <div class="archBox client"><strong>Website</strong><span>Next.js · React · TypeScript</span></div>
+          <div class="archBox ext"><strong>Audio CDN</strong><span>Cloudflare R2 · MP3 chapters and per-verse timings</span></div>
+        </div>
+        <div class="archArrow">▼ HTTPS / JSON ▼</div>
+        <div class="archRow r1">
+          <div class="archBox api"><strong>FastAPI backend on Railway</strong><span>Auth · practice and scoring · revision · Bible text · search and AI · consent and privacy</span></div>
+        </div>
+        <div class="archArrow">▼ ▼ ▼</div>
+        <div class="archRow r4">
+          <div class="archBox"><strong>PostgreSQL + pgvector</strong><span>Accounts, profiles, progress, Bible editions, embeddings</span></div>
+          <div class="archBox"><strong>Redis + Celery</strong><span>Email, indexing, retryable jobs</span></div>
+          <div class="archBox"><strong>Scheduled maintenance</strong><span>Clean-up and housekeeping jobs</span></div>
+          <div class="archBox ext"><strong>OpenAI</strong><span>Embeddings, Verse Helper, speech-to-text</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STACK ===================== -->
+    <section class="caseSection" aria-label="Tech stack">
+      <h2>Tech stack</h2>
+      <div class="stack">
+        <div><strong>Mobile</strong><span>React Native, Expo (SDK 58), TypeScript, Redux Toolkit, React Navigation, expo-audio, expo-speech, expo-speech-recognition, expo-file-system, SecureStore, AsyncStorage, Google and Apple sign-in</span></div>
+        <div><strong>Backend</strong><span>Python, FastAPI, Pydantic, SQLAlchemy, Alembic migrations, JWT access tokens with rotating refresh tokens</span></div>
+        <div><strong>Data</strong><span>PostgreSQL, pgvector, full-text search, Redis, Celery workers</span></div>
+        <div><strong>AI</strong><span>OpenAI chat, embeddings and speech-to-text; hybrid retrieval (vector + full-text, Reciprocal Rank Fusion); grounding and prompt-injection checks</span></div>
+        <div><strong>Audio</strong><span>Google Cloud Text-to-Speech (Chirp 3 HD) generation pipeline in Python, Cloudflare R2 with a custom domain, phone text-to-speech as fallback</span></div>
+        <div><strong>Web</strong><span>Next.js, React, TypeScript: website, sign-in, dashboard, password reset, account deletion and invite links</span></div>
+        <div><strong>Delivery</strong><span>Docker and Docker Compose, Railway, GitHub, Expo EAS Build, App Store Connect, TestFlight, Google Play Console</span></div>
+        <div><strong>Testing</strong><span>Jest, TypeScript type checks</span></div>
+      </div>
+    </section>
+
+    <!-- ===================== ENGINEERING ===================== -->
+    <section class="caseSection" aria-label="Engineering highlights">
+      <h2>Engineering highlights</h2>
+
+      <div class="caseBlock">
+        <h3>A multilingual Bible data pipeline</h3>
+        <p>
+          The Bible text in 29 languages is converted from published source files (USFM and similar)
+          into one PostgreSQL model, with each edition's licence and attribution recorded. The app
+          handles right-to-left scripts (Arabic, Hebrew, Persian, Urdu) and many Indian scripts.
+          Fixes to source text are limited to encoding problems, such as stray HTML entities or a Latin
+          letter typed in place of a full stop, and go in as reviewed database migrations. The wording
+          of the Bible is never changed.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>A complete Tamil audio Bible, built within free cloud credit</h3>
+        <p>
+          I wrote a Python pipeline that generates every chapter with Google's Chirp 3 HD voice
+          (about 4.5 million characters), records the timing of each verse, and uploads the audio to
+          Cloudflare R2. It tracks spending against a budget cap, splits sentences that are too long
+          for the voice service, and can resume after any failure. In the app, playback runs
+          continuously across verses, highlights each verse in time, and falls back to the phone's
+          own voice when the recording isn't available.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Progress that survives a bad connection</h3>
+        <p>
+          Every finished round is saved on the phone first, then sent to the server. Waiting rounds are
+          sent on sign-in and whenever the app returns to the foreground. Each round carries its own ID,
+          so the server counts it once even if it arrives twice.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Finding a slow first verse</h3>
+        <p>
+          Testing showed that the first verse of a chosen chapter could take about 7 seconds. I measured
+          the API from outside, ruled out server sleep and the job queue, and traced it to a check that
+          scanned the whole Bible table to list the stored editions. Replacing it with a walk over the
+          existing index gave the same result while reading under 1 MB instead of about 200 MB on a
+          622,000-verse test database, and the first verse now loads almost instantly.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>AI with guardrails</h3>
+        <p>
+          The AI features never answer from the model alone. Search combines vector and full-text
+          retrieval and is allowed to return nothing. Generated explanations are checked against the
+          retrieved passages, so an invented quotation or reference is caught and refused. User-supplied
+          text is kept apart from the instructions. Smart Search uses AI only for accounts that have
+          given permission, and never for profiles under 13. Scoring, revision scheduling and sign-in stay
+          deterministic, because they need to be predictable and explainable to a parent.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Built for children and families</h3>
+        <p>
+          Family profiles with parental consent, short-lived access tokens with rotating refresh tokens,
+          secure on-device storage, explicit opt-in for AI and voice features, and in-app account
+          deletion. The app has no ads and no purchases.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== DELIVERY ===================== -->
+    <section class="caseSection" aria-label="Testing and release">
+      <h2>Testing and release</h2>
+      <div class="statRow">
+        <div class="stat"><b>29</b><span>Bible languages</span></div>
+        <div class="stat"><b>5</b><span>activities, 3 levels each</span></div>
+        <div class="stat"><b>1,189</b><span>Tamil audio chapters</span></div>
+        <div class="stat"><b>3</b><span>platforms: iOS, Android, web</span></div>
+      </div>
+      <div class="caseCopy" style="margin-top:16px">
+        <p>
+          Every change is planned first, then built as a small patch and checked on a fresh copy of the
+          code with the app's Jest tests and TypeScript checks before release. Builds go through Expo
+          EAS to TestFlight, App Store Connect and Google Play Console. The backend deploys to Railway
+          from the main branch, with database migrations and backups before any data change. The store
+          listings are written in several languages to reach learners in their own language.
+        </p>
+      </div>
+    </section>
+
+    <section class="caseSection" aria-label="What's next">
+      <h2>What's next</h2>
+      <div class="caseCopy">
+        <p>
+          Offline practice for every activity, with progress saved on the phone and synced when the
+          connection returns; and recorded audio for more languages.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== LEARNED ===================== -->
+    <section class="caseSection" aria-label="What I learned">
+      <h2>What it taught me</h2>
+      <div class="caseCopy">
+        <p>
+          React Native is still where I am strongest. Building this product end to end taught me to
+          follow a feature all the way through: from the screen to the API contract, the database,
+          background work, AI services, release and support. It also taught me product judgement:
+          keeping things simple for children, never leaving a learner stuck on a screen, and saying no
+          to features that would make the app harder to trust.
+        </p>
+      </div>
+    </section>
+
+    <nav class="caseNav" aria-label="More projects">
+      <a class="btn" href="./index.html#projects">All projects</a>
+      <a class="btn" href="./maintimizer.html">MaintiMizer case study</a>
+      <a class="btn" href="./loungelinked.html">LoungeLinked case study</a>
+      <a class="btn primary" href="./index.html#contact">Get in touch</a>
+    </nav>
+  </main>
 </body>
 </html>

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Greta Allwyn | React Native & Full-Stack Developer</title>
-  <meta name="description" content="React Native / Expo and full-stack developer with commercial and enterprise experience across mobile delivery, APIs, backend services, integrations, testing, CI/CD and App Store / Google Play releases." />
+  <title>Greta Allwyn | React Native Developer</title>
+  <meta name="description" content="React Native developer with nearly five years shipping production iOS and Android apps: an enterprise maintenance platform, a consumer travel product, and my own app, Scripture Memory Stars." />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -14,7 +14,6 @@
         <div class="brand"><span class="dot" aria-hidden="true"></span><span>Greta Allwyn</span></div>
         <nav aria-label="Primary">
           <ul>
-            <li><a href="#about">About</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#skills">Skills</a></li>
@@ -26,270 +25,135 @@
   </header>
 
   <main class="wrap">
+
     <section class="hero" aria-label="Intro">
       <div class="heroCard">
         <div class="inner">
-          <div class="kicker"><span class="pill" aria-hidden="true"></span>Open to Permanent and Contract Roles</div>
-          <h1 class="title">React Native / Full-Stack Developer focused on end-to-end product delivery.</h1>
+          <div class="kicker"><span class="pill" aria-hidden="true"></span>Open to permanent and contract roles</div>
+          <h1 class="title">React Native developer shipping production iOS and Android apps.</h1>
           <p class="subtitle">
-            I work across mobile UI, APIs, backend services, data and release workflows. My strongest commercial experience is in React Native / Expo, including hands-on ownership of TestFlight, App Store Connect and Google Play Console releases, with backend work in Rails / GraphQL and independent FastAPI / PostgreSQL products.
-          </p>
-          <p class="subtitle small">
-            4+ years of commercial React Native experience across a consumer travel product and an enterprise CMMS / EAM application, plus independent product work involving semantic search, embeddings and RAG.
+            Nearly five years as sole developer on the mobile app of an <strong>enterprise maintenance platform</strong>
+            and on a full-stack <strong>consumer travel product</strong>, from inherited, undocumented code to
+            App Store and Google Play releases. I also designed, built and released my own app, <strong>Scripture Memory Stars</strong>,
+            end to end.
           </p>
           <div class="ctaRow">
             <a class="btn primary" href="#projects">View projects</a>
-            <a class="btn" href="https://youtube.com/shorts/_eG5IxXLwgU?feature=share" target="_blank" rel="noopener noreferrer">LoungeLinked demo</a>
-            <a class="btn" href="https://youtube.com/shorts/KSSaIAK7g28?feature=share" target="_blank" rel="noopener noreferrer">MaintiMizer demo</a>
+            <a class="btn" href="./Greta_Allwyn_CV.pdf" target="_blank" rel="noopener">Download CV</a>
             <a class="btn" href="#contact">Contact</a>
           </div>
         </div>
       </div>
-
       <aside class="photoCard" aria-label="Profile photo">
         <div class="photoFrame"><img src="./Greta_pic.jpg" alt="Greta Allwyn" /></div>
       </aside>
     </section>
 
-    <section id="about" class="section" aria-label="About">
-      <div class="sectionHead">
-        <div><span class="eyebrow">Working style</span><h2>What I bring</h2></div>
-      </div>
-      <div class="sectionBody">
-        <div class="grid3">
-          <div class="card">
-            <h3>Existing-codebase ownership</h3>
-            <p class="muted">Comfortable investigating unfamiliar or lightly documented applications, tracing business flows and making targeted changes without rewriting working functionality unnecessarily.</p>
-          </div>
-          <div class="card">
-            <h3>Feature-to-store delivery</h3>
-            <p class="muted">Experience taking features from requirements through mobile UI, API / backend changes, data handling, third-party integration, testing and CI/CD through to TestFlight, App Store and Google Play release.</p>
-          </div>
-          <div class="card">
-            <h3>Independent, but collaborative</h3>
-            <p class="muted">Used to working autonomously while communicating directly with business stakeholders, senior developers and third-party providers to clarify requirements and resolve integration issues.</p>
-          </div>
-        </div>
-        <div class="noteCard">
-          <strong>AI-assisted engineering</strong>
-          <p class="muted">I use AI tools to support requirement analysis, unfamiliar-code investigation, solution breakdown, debugging, migration work and code review. I review, adapt and test the implementation myself rather than treating generated code as a finished solution.</p>
-        </div>
-      </div>
-    </section>
-
     <section id="projects" class="section" aria-label="Projects">
       <div class="sectionHead">
-        <div><span class="eyebrow">Professional work</span><h2>Commercial & Enterprise Projects</h2></div>
-        <p class="sectionIntro">Selected production work showing the areas I have personally maintained, implemented and released.</p>
+        <div><span class="eyebrow">Commercial work</span><h2>Enterprise and consumer projects</h2></div>
       </div>
       <div class="sectionBody">
-        <div class="grid2 professionalGrid">
-          <article class="card projectCard">
-            <div class="projectTop">
-              <div>
-                <span class="projectType">Commercial travel product · Pre-launch</span>
-                <h3>LoungeLinked</h3>
-                <p class="muted">React Native / Expo · Ruby on Rails · Apollo GraphQL · PostgreSQL · Heroku</p>
-              </div>
-              <div class="projectLinks">
-                <a class="demoLink" href="https://youtube.com/shorts/_eG5IxXLwgU?feature=share" target="_blank" rel="noopener noreferrer">Watch demo</a>
-                <a class="demoLink secondary" href="https://www.loungelinked.com" target="_blank" rel="noopener noreferrer">Website</a>
-              </div>
-            </div>
-            <p class="projectSummary">Inherited an outdated, lightly documented full-stack application and became the sole mobile developer responsible for understanding, maintaining and extending it.</p>
-            <ul class="list compactList">
-              <li>Reconstructed application flows and business logic from source code, the working app and stakeholder discussions.</li>
-              <li>Designed and implemented the DragonPass lounge-pass purchase journey and coordinated directly with DragonPass on API behaviour and migration requirements.</li>
-              <li>Worked on Stripe payments / webhooks, Telnyx SMS / OTP, push notifications, chat, wallet / transaction history and QR-code-related functionality.</li>
-              <li>Worked across the React Native frontend and existing Rails / GraphQL backend when features or fixes crossed the application boundary.</li>
-              <li>Owned the mobile release workflow through TestFlight, App Store Connect and Google Play Console, including store-listing / compliance work; also handled Git / PR workflows, CircleCI failures and Jest / RSpec test issues.</li>
-            </ul>
-            <div class="tags">
-              <span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">Rails</span><span class="tag">Apollo GraphQL</span><span class="tag">PostgreSQL</span><span class="tag">Stripe</span><span class="tag">DragonPass</span><span class="tag">Telnyx</span><span class="tag">CircleCI</span><span class="tag">Jest</span><span class="tag">RSpec</span><span class="tag">TestFlight</span><span class="tag">App Store Connect</span><span class="tag">Google Play Console</span>
+        <div class="pGrid">
+
+          <article class="pCard">
+            <span class="pBadge enterprise">Enterprise · Mobile front end · Live</span>
+            <h3>MaintiMizer Mobile</h3>
+            <p class="muted">The mobile front end of an enterprise maintenance (CMMS / EAM) platform used by manufacturers. I took over a limited app, completed work requests, built the inventory module with barcode scanning, and added Microsoft sign-in.</p>
+            <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">SOAP / ASMX</span><span class="tag">Barcode scanning</span><span class="tag">Microsoft Entra ID</span></div>
+            <div class="pLinks">
+              <a class="btn primary" href="./maintimizer.html">Case study →</a>
+              <a class="btn" href="./maintimizer.html#demo">Demo</a>
+              <a class="btn" href="https://apps.apple.com/us/app/mobile-maintimizer-ez/id1493563084" target="_blank" rel="noopener noreferrer">App Store</a>
+              <a class="btn" href="https://play.google.com/store/apps/details?id=com.ashcomtech.wrapp" target="_blank" rel="noopener noreferrer">Google Play</a>
             </div>
           </article>
 
-          <article class="card projectCard">
-            <div class="projectTop">
-              <div>
-                <span class="projectType">Enterprise CMMS / EAM</span>
-                <h3>MaintiMizer Mobile</h3>
-                <p class="muted">React Native / Expo · SOAP / ASMX · MS SQL-backed enterprise platform</p>
-              </div>
-              <a class="demoLink" href="https://youtube.com/shorts/KSSaIAK7g28?feature=share" target="_blank" rel="noopener noreferrer">Watch demo</a>
-            </div>
-            <p class="projectSummary">Enhanced the existing MaintiMizer mobile application and independently delivered the mobile Inventory workflows used alongside its enterprise maintenance platform.</p>
-            <ul class="list compactList">
-              <li>Expanded Work Request functionality from create / view into update and delete workflows.</li>
-              <li>Added device-library image selection and barcode scanning for maintenance use cases.</li>
-              <li>Built Inventory workflows for part search, issue / receive, physical count and receiving against a purchase order.</li>
-              <li>Integrated the mobile app with existing SOAP / ASMX services and debugged issues across the mobile / service boundary.</li>
-              <li>Handled iOS and Android publishing through TestFlight / App Store Connect and Google Play Console, including store listings and release-related compliance; also contributed to VB.NET / ASP.NET / MS SQL Server web-product enhancement work.</li>
-            </ul>
-            <div class="tags">
-              <span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">CMMS / EAM</span><span class="tag">Inventory</span><span class="tag">Barcode Scanning</span><span class="tag">SOAP / ASMX</span><span class="tag">VB.NET / ASP.NET</span><span class="tag">MS SQL Server</span><span class="tag">TestFlight</span><span class="tag">App Store Connect</span><span class="tag">Google Play Console</span>
+          <article class="pCard">
+            <span class="pBadge consumer">Consumer travel · Full stack · Pre-launch</span>
+            <h3>LoungeLinked</h3>
+            <p class="muted">A full-stack travel product for sharing or buying airport lounge passes. I took over the undocumented app and API, modernised them, and built the DragonPass purchase journey end to end, with Stripe payments and Apple Pay.</p>
+            <div class="tags"><span class="tag">React Native</span><span class="tag">Rails / GraphQL</span><span class="tag">Stripe</span><span class="tag">DragonPass API</span><span class="tag">Heroku</span></div>
+            <div class="pLinks">
+              <a class="btn primary" href="./loungelinked.html">Case study →</a>
+              <a class="btn" href="./loungelinked.html#demo">Demo</a>
             </div>
           </article>
+
         </div>
       </div>
     </section>
 
-    <section id="independent-projects" class="section" aria-label="Independent projects">
+    <section class="section" aria-label="Own product">
       <div class="sectionHead">
-        <div><span class="eyebrow">Independent products</span><h2>Applied Full-Stack & AI Product Work</h2></div>
-        <p class="sectionIntro">Products I am building outside my commercial work to deepen full-stack, search / retrieval and AI integration skills.</p>
+        <div><span class="eyebrow">My own products</span><h2>Designed and built end to end</h2></div>
       </div>
       <div class="sectionBody">
-        <div class="grid2">
-          <article class="card projectCard">
-            <div class="projectTop">
-              <div>
-                <span class="projectType">In testing · nearing release</span>
-                <h3>Scripture Memory Stars (SMS)</h3>
-                <p class="muted">React Native / Expo · TypeScript · FastAPI · PostgreSQL / pgvector · Redis / Celery · OpenAI</p>
-              </div>
-              <div class="projectLinks">
-                <a class="demoLink" href="./scripture-memory-stars.html">View case study</a>
-                <a class="demoLink secondary smsVideoLink" href="#" aria-disabled="true" title="Add the YouTube URL before publishing">Watch demo</a>
-              </div>
+        <article class="pCard pWide">
+          <div class="pWideText">
+            <span class="pBadge own">Live on the App Store and Google Play</span>
+            <h3>Scripture Memory Stars</h3>
+            <p class="muted">A Bible-memory app for children and families: five short activities, progress and revision, and the whole Bible to read and listen to in 29 languages. I built the mobile app, the FastAPI backend, the AI search and the audio pipeline, and run it in production.</p>
+            <div class="tags"><span class="tag">React Native · TypeScript</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL · pgvector</span><span class="tag">OpenAI · RAG</span><span class="tag">Railway</span></div>
+            <div class="pLinks">
+              <a class="btn primary" href="./scripture-memory-stars.html">Case study →</a>
+              <a class="btn" href="./scripture-memory-stars.html#demo">Demo</a>
+              <a class="btn" href="https://apps.apple.com/us/app/scripture-memory-stars/id6828568798" target="_blank" rel="noopener noreferrer">App Store</a>
+              <a class="btn" href="https://play.google.com/store/apps/details?id=com.gretaallwyn.scripturememorystars" target="_blank" rel="noopener noreferrer">Google Play</a>
+              <a class="btn" href="https://scripturememorystars.appstarnestlabs.com" target="_blank" rel="noopener noreferrer">Website</a>
             </div>
-            <p class="projectSummary">A personal mobile-first project that grew into a full-stack learning product and gave me practical experience with backend engineering, semantic search, RAG, speech-to-text and deployment.</p>
-            <ul class="list compactList">
-              <li>Built React Native / Expo practice flows, learner profiles, scoring, progress and voice-recitation features.</li>
-              <li>Developed a FastAPI backend with PostgreSQL, SQLAlchemy, Alembic, Redis / Celery and background jobs.</li>
-              <li>Implemented semantic search and a hybrid RAG pipeline using embeddings, pgvector, lexical retrieval, RRF and grounding checks.</li>
-              <li>Added Whisper-based speech-to-text, privacy controls, secure authentication and a companion Next.js web application.</li>
-              <li>Containerised the local stack with Docker and deployed hosted services with Railway; Android builds are produced with Expo EAS.</li>
-            </ul>
-            <div class="tags">
-              <span class="tag">React Native / Expo</span><span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">SQLAlchemy</span><span class="tag">Alembic</span><span class="tag">pgvector</span><span class="tag">OpenAI API</span><span class="tag">Embeddings</span><span class="tag">RAG</span><span class="tag">Whisper</span><span class="tag">Redis / Celery</span><span class="tag">Next.js</span><span class="tag">Docker</span><span class="tag">Railway</span><span class="tag">Expo EAS</span>
-            </div>
-          </article>
-
-          <article class="card projectCard">
-            <div class="projectTop">
-              <div>
-                <span class="projectType">In development</span>
-                <h3>Living Archive</h3>
-                <p class="muted">React Native / Expo · Next.js · FastAPI · PostgreSQL / pgvector · OpenAI · Redis / Celery · Docker</p>
-              </div>
-            </div>
-            <p class="projectSummary">A personal and family archive product combining structured memories, media and AI-assisted retrieval over archive content.</p>
-            <ul class="list compactList">
-              <li>Built backend foundations for archives, members / invites, memories, uploads, timeline data, chat and authentication.</li>
-              <li>Implemented vector / semantic retrieval with PostgreSQL pgvector and an Ask Archive flow that grounds AI responses in stored archive content.</li>
-              <li>Implemented OpenAI-backed RAG and embedding-based retrieval over stored archive content.</li>
-              <li>Added durable media-asset storage, Expo image picking and web import flows; Google Photos / Drive picker code is integrated, with cloud credentials still required for live use.</li>
-              <li>Developed and tested the Dockerised FastAPI backend using PostgreSQL/pgvector, Redis/Celery, Alembic migrations and automated backend tests.</li>
-            </ul>
-            <div class="tags">
-              <span class="tag">React Native / Expo</span><span class="tag">Next.js</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">pgvector</span><span class="tag">OpenAI</span><span class="tag">Embeddings</span><span class="tag">RAG</span><span class="tag">Semantic Search</span><span class="tag">Redis / Celery</span><span class="tag">Docker</span><span class="tag">Media Uploads</span>
-            </div>
-          </article>
-        </div>
+          </div>
+          <div class="pWideLogo"><img src="./sms-logo.png" alt="Scripture Memory Stars logo" /></div>
+        </article>
+        <article class="pCard" style="margin-top:18px">
+          <span class="pBadge own">In development</span>
+          <h3>Living Archive</h3>
+          <p class="muted">A family archive for memories and media, with an "Ask Archive" feature that answers questions from the archive's own content. Backend foundations, uploads and retrieval are built; no public demo yet.</p>
+          <div class="tags"><span class="tag">React Native / Expo</span><span class="tag">Next.js</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL · pgvector</span><span class="tag">OpenAI</span></div>
+        </article>
       </div>
     </section>
 
     <section id="experience" class="section" aria-label="Experience">
-      <div class="sectionHead"><div><span class="eyebrow">Career</span><h2>Experience Timeline</h2></div></div>
+      <div class="sectionHead"><div><span class="eyebrow">Career</span><h2>Experience</h2></div></div>
       <div class="sectionBody">
-        <div class="timeline">
-          <div class="role">
-            <div class="top"><strong>Independent Software Contractor — React Native / Full-Stack Delivery</strong><span class="when">Apr 2025 – Present</span><span class="where">UK</span></div>
-            <p class="muted">Continued product delivery after Ashcom Technologies closed its UK operation. Work has included LoungeLinked and MaintiMizer; following the Ashcom / FactoryWiz transition in 2026, MaintiMizer work continued with Celsus Software.</p>
-          </div>
-          <div class="role">
-            <div class="top"><strong>Ashcom Technologies — React Native Developer</strong><span class="when">Jan 2022 – Apr 2025</span><span class="where">UK</span></div>
-            <p class="muted">Mobile development across LoungeLinked and MaintiMizer, progressing from mobile feature enhancement into broader ownership of integrations, releases and cross-stack problem solving.</p>
-          </div>
-          <div class="role">
-            <div class="top"><strong>WhiteHat Jr — Coding & Mathematics Instructor</strong><span class="when">Jun 2020 – Aug 2021</span><span class="where">India</span></div>
-            <p class="muted">Returned to technology through hands-on online teaching, learning and teaching JavaScript game development and React Native / Expo mobile-app concepts alongside mathematics.</p>
-          </div>
-          <div class="role">
-            <div class="top"><strong>Career Break</strong><span class="when">Nov 2011 – Jun 2020</span></div>
-            <p class="muted">Career break for childcare and family responsibilities before returning to technology in 2020.</p>
-          </div>
-          <div class="role">
-            <div class="top"><strong>Infosys — Software Engineer</strong><span class="when">2007 – Nov 2011</span><span class="where">India</span></div>
-            <p class="muted">Trained in .NET and Microsoft SQL Server. Worked on Nationwide Building Society metadata / reporting using System Architect and VBA, and Royal Bank of Scotland projects involving SQL Server operations and PL/SQL extraction / reporting over capital-markets trade data.</p>
-          </div>
+        <div class="xpList">
+          <div class="xp"><span class="when">Apr 2025 – Present</span><div><strong>React Native Developer, contract (sole trader)</strong><span class="muted">Celsus Software (from Apr 2026) and Ashcom Technologies. MaintiMizer and LoungeLinked, continuing after Ashcom closed its UK operation and MaintiMizer moved to Celsus.</span></div></div>
+          <div class="xp"><span class="when">Jan 2022 – Apr 2025</span><div><strong>React Native Developer, Ashcom Technologies, UK</strong><span class="muted">Permanent role. Sole developer on MaintiMizer (mobile front end) and LoungeLinked (full stack).</span></div></div>
+          <div class="xp"><span class="when">Jun 2020 – Jul 2021</span><div><strong>Coding Instructor and Mentor, WhiteHat Education, India</strong><span class="muted">Project-based teaching in JavaScript and React Native.</span></div></div>
+          <div class="xp"><span class="when">Nov 2011 – May 2020</span><div><strong>Career break</strong><span class="muted">Family responsibilities, then a return to development through self-learning and teaching.</span></div></div>
+          <div class="xp"><span class="when">Jul 2007 – Nov 2011</span><div><strong>Software Developer, Infosys, India</strong><span class="muted">.NET, SQL Server and PL/SQL for Nationwide Building Society and Royal Bank of Scotland.</span></div></div>
         </div>
       </div>
     </section>
 
     <section id="skills" class="section" aria-label="Skills">
-      <div class="sectionHead">
-        <div><span class="eyebrow">Evidence-based</span><h2>Technical Skills</h2></div>
-        <p class="sectionIntro">Commercial production experience and technologies used in active independent product work are separated where that distinction matters.</p>
-      </div>
+      <div class="sectionHead"><div><span class="eyebrow">Toolkit</span><h2>Skills</h2></div></div>
       <div class="sectionBody">
-        <div class="grid2">
-          <div class="card">
-            <h3>Mobile development</h3>
-            <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">JavaScript</span><span class="tag">React Navigation</span><span class="tag">Context API</span><span class="tag">AsyncStorage</span><span class="tag">Jest</span><span class="tag">TypeScript — independent products</span></div>
-          </div>
-          <div class="card">
-            <h3>Backend, web & data</h3>
-            <div class="tags"><span class="tag">Ruby on Rails — working experience</span><span class="tag">FastAPI — independent products</span><span class="tag">Apollo GraphQL</span><span class="tag">REST APIs</span><span class="tag">SOAP / ASMX</span><span class="tag">PostgreSQL</span><span class="tag">MS SQL Server</span><span class="tag">Oracle PL/SQL</span><span class="tag">Next.js — independent product</span></div>
-          </div>
-          <div class="card">
-            <h3>AI, retrieval & search</h3>
-            <div class="tags"><span class="tag">OpenAI API — independent products</span><span class="tag">Embeddings</span><span class="tag">pgvector</span><span class="tag">Semantic / Vector Search</span><span class="tag">RAG</span><span class="tag">REVA Bible Retrieval</span><span class="tag">AI-assisted development</span></div>
-          </div>
-          <div class="card">
-            <h3>Integrations & delivery</h3>
-            <div class="tags"><span class="tag">Stripe</span><span class="tag">Apple Pay setup</span><span class="tag">DragonPass API</span><span class="tag">Telnyx / Twilio SMS</span><span class="tag">Push Notifications</span><span class="tag">Git / GitHub</span><span class="tag">CircleCI</span><span class="tag">Heroku</span><span class="tag">Docker</span><span class="tag">App Store Connect</span><span class="tag">TestFlight</span><span class="tag">Google Play Console</span><span class="tag">Redux — personal projects</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="education" class="section" aria-label="Education">
-      <div class="sectionHead"><div><span class="eyebrow">Education</span><h2>Academic Background</h2></div></div>
-      <div class="sectionBody">
-        <div class="card">
-          <h3>Bachelor of Engineering in Computer Science and Engineering</h3>
-          <p class="muted">Anna University, Chennai, India · Graduated April 2007</p>
+        <div class="skillRows">
+          <div><strong>Mobile</strong><span>React Native, Expo, TypeScript, JavaScript, React Navigation, Redux Toolkit, Context API, Apollo Client, Formik</span></div>
+          <div><strong>Backend &amp; data</strong><span>Ruby on Rails, GraphQL, FastAPI (Python), REST, SOAP / ASMX integration, PostgreSQL, pgvector, Redis, Celery, Delayed Job, MS SQL Server</span></div>
+          <div><strong>LLMs &amp; AI</strong><span>OpenAI API (GPT-4o-mini), prompt design with structured output, embeddings, RAG with pgvector and hybrid search, grounding and safety checks, speech-to-text</span></div>
+          <div><strong>Integrations</strong><span>Stripe (Checkout, webhooks, Apple Pay), DragonPass API, Telnyx / Twilio, push notifications, Microsoft Entra ID, Google and Apple sign-in, Cloudinary</span></div>
+          <div><strong>Delivery</strong><span>Heroku, Railway, Docker, GitHub, CircleCI, Expo EAS, App Store Connect, TestFlight, Google Play Console, Jest, RSpec</span></div>
         </div>
       </div>
     </section>
 
     <section id="contact" class="section" aria-label="Contact">
-      <div class="sectionHead">
-        <div><span class="eyebrow">Permanent or contract</span><h2>Contact</h2></div>
-        <p class="sectionIntro">Interested in React Native / full-stack work where practical delivery, integrations and ownership of an existing or evolving product are important.</p>
-      </div>
+      <div class="sectionHead"><div><span class="eyebrow">Permanent or contract</span><h2>Contact</h2></div></div>
       <div class="sectionBody">
-        <div class="grid2">
-          <div class="card">
-            <h3>Get in touch</h3>
-            <ul class="list">
-              <li>Email: <a href="mailto:gretaphilip29@gmail.com">gretaphilip29@gmail.com</a></li>
-              <li>LinkedIn: <a href="https://www.linkedin.com/in/greta-allwyn-384b2221b" target="_blank" rel="noopener noreferrer">linkedin.com/in/greta-allwyn-384b2221b</a></li>
-              <li>GitHub: <a href="https://github.com/gretaallwyn" target="_blank" rel="noopener noreferrer">github.com/gretaallwyn</a></li>
-              <li>Location: Witham, Essex, UK</li>
-            </ul>
-          </div>
-          <div class="card">
-            <h3>Professional demos</h3>
-            <ul class="list">
-              <li><a href="https://youtube.com/shorts/_eG5IxXLwgU?feature=share" target="_blank" rel="noopener noreferrer">LoungeLinked mobile app demo</a></li>
-              <li><a href="https://www.loungelinked.com" target="_blank" rel="noopener noreferrer">LoungeLinked public website</a></li>
-              <li><a href="https://youtube.com/shorts/KSSaIAK7g28?feature=share" target="_blank" rel="noopener noreferrer">MaintiMizer mobile app demo</a></li>
-            </ul>
-            <p class="muted small">SMS and Living Archive demos can be added here when release-ready.</p>
-          </div>
+        <div class="contactRow">
+          <a class="btn primary" href="mailto:gretaphilip29@gmail.com">gretaphilip29@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/greta-allwyn-384b2221b" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn" href="https://github.com/gretaallwyn" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn" href="./Greta_Allwyn_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
         </div>
-        <p class="foot">© <span id="year">2026</span> Greta Allwyn · React Native / Full-Stack Developer</p>
+        <p class="muted small" style="margin-top:14px">Witham, Essex, UK · Indefinite Leave to Remain, no sponsorship required</p>
+        <p class="foot">© <span id="year">2026</span> Greta Allwyn</p>
       </div>
     </section>
   </main>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
-  <script>
-    document.querySelectorAll('.smsVideoLink[aria-disabled="true"]').forEach(function(link){
-      link.addEventListener('click', function(event){ event.preventDefault(); });
-    });
-  </script>
 </body>
 </html>

@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MaintiMizer Mobile — Case Study | Greta Allwyn</title>
+  <meta name="description" content="Extending an enterprise CMMS mobile application: work request workflows, barcode scanning, and an inventory module built end to end against legacy SOAP services." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="nav">
+        <div class="brand"><span class="dot" aria-hidden="true"></span><span>Greta Allwyn</span></div>
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="./index.html#projects">Projects</a></li>
+            <li><a href="./index.html#experience">Experience</a></li>
+            <li><a href="./index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap caseStudyPage">
+
+    <section class="caseHero" aria-label="Overview">
+      <div class="caseHeroCopy">
+        <span class="eyebrow">Enterprise CMMS / EAM · In production</span>
+        <h1>MaintiMizer Mobile</h1>
+        <p class="caseLead">
+          The mobile companion to an enterprise maintenance management platform used by manufacturing
+          companies. I took over an application that did very little, completed the Work Request module,
+          designed and built the Inventory module from scratch, and am now building the Work Order module.
+        </p>
+        <div class="ctaRow">
+          <a class="btn primary" href="#demo">Watch the demo</a>
+          <a class="btn" href="https://apps.apple.com/us/app/mobile-maintimizer-ez/id1493563084" target="_blank" rel="noopener noreferrer">App Store</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.ashcomtech.wrapp" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a class="btn" href="./index.html#contact">Get in touch</a>
+        </div>
+      </div>
+      <aside class="smsBrandCard" aria-label="Project summary">
+        <div style="text-align:center">
+          <div style="font-size:2.6rem;line-height:1">🏭</div>
+          <p class="muted" style="margin-top:12px;font-size:.95rem">
+            React Native · Expo<br />SOAP / ASMX integration
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <div class="factsGrid">
+      <div class="factCard"><strong>Role</strong><span>Sole mobile developer (front end)</span></div>
+      <div class="factCard"><strong>Duration</strong><span>2022 – present</span></div>
+      <div class="factCard"><strong>Platforms</strong><span>iOS · Android</span></div>
+      <div class="factCard"><strong>Status</strong><span>Live, in production</span></div>
+    </div>
+
+    <section class="keyBox" aria-label="Key contributions">
+      <h2>Key contributions</h2>
+      <ul>
+        <li><b>Work Request module:</b> extended from create-and-view to the full lifecycle, with photo and document attachments.</li>
+        <li><b>Inventory module:</b> designed and built end to end: part search and details, stockrooms, issue and receive, and physical count, with barcode and QR scanning.</li>
+        <li><b>Work Order module</b> (in development): hours, notes, parts, attachments, scanning and in-app voice dictation.</li>
+        <li><b>Microsoft Entra ID sign-in</b> alongside the existing login.</li>
+        <li><b>Modernised the app</b> to current Expo and React Native releases, and own iOS and Android releases.</li>
+      </ul>
+    </section>
+
+    <!-- ===================== VIDEO ===================== -->
+    <section id="demo" class="caseSection" aria-label="Demo">
+      <h2>Demo</h2>
+      <div class="videoFrame videoTall">
+        <iframe src="https://www.youtube.com/embed/oiW7-mfSn50?rel=0" title="MaintiMizer mobile demo"
+                allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture"
+                allowfullscreen loading="lazy"></iframe>
+      </div>
+      <p class="demoNote" style="text-align:center"><a href="https://youtube.com/shorts/oiW7-mfSn50" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">Watch on YouTube</a></p>
+    </section>
+
+    <!-- ===================== CONTEXT ===================== -->
+    <section class="caseSection" aria-label="Context">
+      <h2>Context</h2>
+      <div class="caseCopy">
+        <p>
+          MaintiMizer is a CMMS and EAM platform — computerised maintenance management — used by
+          manufacturing companies to track assets, maintenance work and spare parts. The main product is
+          a long-established web application built on VB.NET and ASP.NET over Microsoft SQL Server.
+        </p>
+        <p>
+          The mobile application was a much smaller companion piece. When I took it on it could create a
+          work request and list open and closed work orders. Everything else still required a desktop,
+          which is awkward for the people this product is for: maintenance engineers who are standing in
+          front of the machine, not sitting at a computer.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== PROBLEM ===================== -->
+    <section class="caseSection" aria-label="The problem">
+      <h2>The problem</h2>
+      <div class="caseCopy">
+        <ul class="caseList">
+          <li><strong>The mobile app was read-mostly.</strong> A request could be raised but not
+            corrected or withdrawn, so mistakes had to be fixed on the desktop product.</li>
+          <li><strong>No inventory access at all.</strong> Stores and parts work — the most
+            movement-heavy part of a maintenance operation — was desktop only.</li>
+          <li><strong>A legacy service boundary.</strong> The mobile client talks to the enterprise
+            platform over existing SOAP / ASMX services, which are strict about shape and unforgiving
+            about error reporting.</li>
+          <li><strong>No documentation, again.</strong> As with the other product, I worked from the
+            source and from the behaviour of the running system.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== WHAT I DID ===================== -->
+    <section class="caseSection" aria-label="What I did">
+      <h2>What I did</h2>
+
+      <div class="caseBlock">
+        <h3>Completed the Work Request module</h3>
+        <p>
+          I extended work requests from create-and-view into a full lifecycle with update and delete,
+          so an engineer can correct or withdraw a request from the floor rather than finding a desktop.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Added capture features suited to the actual job</h3>
+        <ul class="caseList">
+          <li><strong>Photo and document attachments</strong> from the camera, the photo library or files,
+            so a fault can be shown rather than described.</li>
+          <li><strong>Barcode scanning</strong>, which removes the most common source of error in this
+            kind of work: typing a part or asset number by hand, in a workshop, with gloves on.</li>
+        </ul>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Designed and built the Inventory module</h3>
+        <p>
+          This was the largest piece of work and I delivered it end to end — screens, flows, service
+          integration and release:
+        </p>
+        <ul class="caseList">
+          <li><strong>Part search</strong> — locating a part by number, description or barcode</li>
+          <li><strong>Issue and receive</strong> — moving stock out to a job and back into stores</li>
+          <li><strong>Part details and stockrooms</strong> — stock levels and locations for each part</li>
+          <li><strong>Physical count</strong> — stocktaking against recorded quantities, with a built-in number pad</li>
+        </ul>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Integrated with the enterprise SOAP services</h3>
+        <p>
+          My role is the mobile front end. The backend team provides the SOAP / ASMX services, and I
+          integrate them: building the XML requests, parsing the responses, and working with the
+          backend team to establish whether a failure came from the mobile client, the request shape
+          or the service itself.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Added Microsoft sign-in</h3>
+        <p>
+          Microsoft Entra ID single sign-on sits alongside the existing login. The app checks whether
+          each customer's server supports it, and only offers the Microsoft button where it does.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Building the Work Order module</h3>
+        <p>
+          Now in development: work order search and detail, labour hours, notes, parts and attachments,
+          scanning, and in-app voice dictation for notes, so engineers can record work without typing.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Kept the platform current</h3>
+        <p>
+          Upgraded the app to current Expo and React Native releases, keeping it buildable and
+          accepted by both stores.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Owned the releases</h3>
+        <p>
+          I handle iOS and Android publishing myself through TestFlight, App Store Connect and Google
+          Play Console, including the store listings and the compliance declarations an enterprise app
+          requires.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== DECISIONS ===================== -->
+    <section class="caseSection" aria-label="Decisions and trade-offs">
+      <h2>Decisions and trade-offs</h2>
+
+      <div class="decision">
+        <h4>Building against the existing SOAP services rather than asking for new APIs</h4>
+        <p>
+          The inventory module could have been simpler to build against a purpose-made REST API. I built
+          it against the services the platform already exposed.
+        </p>
+        <p class="alt">
+          New endpoints would have meant changes to a long-established enterprise product used by paying
+          customers, with the regression risk that carries. Working within the existing contract kept the
+          change contained to the mobile client.
+        </p>
+      </div>
+
+      <div class="decision">
+        <h4>Barcode scanning as a first-class input, not a convenience</h4>
+        <p>
+          Scanning is wired into part search, issue and receive, and physical count rather than being
+          offered as an optional extra on one screen.
+        </p>
+        <p class="alt">
+          Manual entry of part numbers is where errors enter a stores system, and an error there
+          propagates into stock levels and purchasing. Making the scanner the primary path reduces that
+          at source.
+        </p>
+      </div>
+
+      <div class="decision">
+        <h4>Matching the existing product's conventions</h4>
+        <p>
+          The inventory screens follow the terminology and flow of the desktop product rather than
+          introducing a cleaner mobile-native vocabulary.
+        </p>
+        <p class="alt">
+          The people using the app already know the desktop product. Renaming familiar concepts would
+          have been an improvement on paper and a retraining cost in practice.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== RESULT ===================== -->
+    <section class="caseSection" aria-label="Result">
+      <h2>Where it stands</h2>
+      <div class="caseCopy">
+        <p>
+          The application is live on both stores and in use by the platform's customers. The mobile
+          product now covers the maintenance work that genuinely needs to happen away from a desk:
+          raising and correcting work requests with photographs, scanning assets and parts, and running
+          the full stores workflow.
+        </p>
+        <p>
+          I have continued to maintain and extend it through two changes of company — first when the UK
+          operation closed and my engagement moved to a contract, and again after the business was
+          acquired and merged into Celsus Software.
+        </p>
+      </div>
+
+      <div class="limits" style="margin-top:20px">
+        <h3>Worth stating plainly</h3>
+        <ul>
+          <li>This is a B2B product behind customer login, so the demo shows my own test environment
+            rather than live customer data.</li>
+          <li>I cannot publish customer names, deployment numbers or usage figures.</li>
+          <li>My work is the mobile front end. The backend services and the enterprise platform are
+            built by the backend team.</li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="caseNav" aria-label="More work">
+      <a class="btn" href="./index.html#projects">All projects</a>
+      <a class="btn" href="./loungelinked.html">LoungeLinked case study</a>
+      <a class="btn" href="./scripture-memory-stars.html">Scripture Memory Stars</a>
+      <a class="btn" href="./index.html#contact">Get in touch</a>
+    </nav>
+
+  </main>
+</body>
+</html>

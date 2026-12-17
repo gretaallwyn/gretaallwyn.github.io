@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LoungeLinked — Case Study | Greta Allwyn</title>
+  <meta name="description" content="Sole mobile developer on an inherited, undocumented React Native and Ruby on Rails travel product: reconstructing the codebase, building the DragonPass purchase journey, and owning App Store and Google Play releases." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="nav">
+        <div class="brand"><span class="dot" aria-hidden="true"></span><span>Greta Allwyn</span></div>
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="./index.html#projects">Projects</a></li>
+            <li><a href="./index.html#experience">Experience</a></li>
+            <li><a href="./index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap caseStudyPage">
+
+    <section class="caseHero" aria-label="Overview">
+      <div class="caseHeroCopy">
+        <span class="eyebrow">Commercial travel product · Pre-launch</span>
+        <h1>LoungeLinked</h1>
+        <p class="caseLead">
+          A consumer travel application that lets people share spare airport lounge passes, or buy one
+          when no shared pass is available. I joined as its sole developer, inheriting a part-finished app and API with no
+          documentation or handover, and have owned the whole product since: app, API and hosting.
+        </p>
+        <div class="ctaRow">
+          <a class="btn" href="https://www.loungelinked.com" target="_blank" rel="noopener noreferrer">Visit the website</a>
+          <a class="btn primary" href="#demo">Watch the demo</a>
+        </div>
+      </div>
+      <aside class="smsBrandCard" aria-label="Project summary">
+        <div style="text-align:center">
+          <div style="font-size:2.6rem;line-height:1">🛫</div>
+          <p class="muted" style="margin-top:12px;font-size:.95rem">
+            React Native · Expo<br />Ruby on Rails · GraphQL
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <div class="factsGrid">
+      <div class="factCard"><strong>Role</strong><span>Sole developer, full stack</span></div>
+      <div class="factCard"><strong>Duration</strong><span>2022 – present</span></div>
+      <div class="factCard"><strong>Platforms</strong><span>iOS · Android</span></div>
+      <div class="factCard"><strong>Status</strong><span>Pre-launch</span></div>
+    </div>
+
+    <section class="keyBox" aria-label="Key contributions">
+      <h2>Key contributions</h2>
+      <ul>
+        <li><b>Took over an undocumented product</b> with no handover and became its sole developer across the React Native app, Rails / GraphQL API and Heroku.</li>
+        <li><b>Built the DragonPass purchase journey end to end</b>, including the vendor relationship, Stripe payments, Apple Pay and the move to their v2 API.</li>
+        <li><b>Modernised the app</b> to current Expo and React Native releases.</li>
+        <li><b>Extended sign-in, the GraphQL API and the pass-sharing features</b>, and moved SMS codes from Twilio to Telnyx.</li>
+        <li><b>Own the releases</b> on both stores, plus Stripe, push notification and CI configuration.</li>
+      </ul>
+    </section>
+
+    <!-- ===================== VIDEO ===================== -->
+    <section id="demo" class="caseSection" aria-label="Demo">
+      <h2>Demo</h2>
+      <div class="videoFrame videoTall">
+        <iframe src="https://www.youtube.com/embed/WnmWJqVbGrA?rel=0" title="Lounge pass purchase demo"
+                allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture"
+                allowfullscreen loading="lazy"></iframe>
+      </div>
+      <p class="demoNote" style="text-align:center"><a href="https://youtube.com/shorts/WnmWJqVbGrA" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">Watch on YouTube</a></p>
+    </section>
+
+    <!-- ===================== CONTEXT ===================== -->
+    <section class="caseSection" aria-label="Context">
+      <h2>Context</h2>
+      <div class="caseCopy">
+        <p>
+          LoungeLinked was already part-built when it was handed to me. What I received was the source
+          code and a single PDF describing the business vision. There was no technical documentation,
+          no architecture notes, no handover and no design files.
+        </p>
+        <p>
+          I was the only mobile developer on the project. The senior developer and programming head
+          worked on the company's other product and did not know this codebase, so there was nobody to
+          ask. This was also before general-purpose AI assistants were available, so investigation meant
+          reading the code, running the app, and searching for answers one at a time.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== PROBLEM ===================== -->
+    <section class="caseSection" aria-label="The problem">
+      <h2>The problem</h2>
+      <div class="caseCopy">
+        <ul class="caseList">
+          <li><strong>No documented business logic.</strong> The rules governing how passes were shared,
+            matched and redeemed existed only in the code and in stakeholders' heads.</li>
+          <li><strong>Lost third-party access.</strong> Credentials for several external services had
+            gone with previous developers. One Google account had been closed for inactivity and had to
+            be rebuilt rather than recovered.</li>
+          <li><strong>An unfamiliar backend.</strong> The API was Ruby on Rails with Apollo GraphQL.
+            I had not worked with Rails before.</li>
+          <li><strong>Requirements arrived verbally.</strong> There were no written specifications or
+            designs. I gathered requirements directly from the business stakeholders, then produced the
+            screen designs, flows and written documentation myself.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== WHAT I DID ===================== -->
+    <section class="caseSection" aria-label="What I did">
+      <h2>What I did</h2>
+
+      <div class="caseBlock">
+        <h3>Reconstructed the application from source</h3>
+        <p>
+          I rebuilt an understanding of the product by running the app, tracing each screen back through
+          the GraphQL layer to the Rails models, and writing down what each flow actually did. That
+          written record became the project's first documentation.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Recovered the external service accounts</h3>
+        <p>
+          I audited every third-party dependency the application relied on, worked out which accounts
+          still existed, restored access where it was possible, and recreated the accounts and
+          configuration where it was not.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Built the DragonPass purchase journey</h3>
+        <p>
+          The original product only worked if another member had a spare pass to share. I designed and
+          built the paid alternative end to end: every screen, the navigation, the payment flow and the
+          error states.
+        </p>
+        <p>
+          My employer did not have a relationship in place with DragonPass, so I established one. I
+          contacted them directly, arranged the calls, worked through their API documentation myself and
+          resolved behaviour questions with their team. I later migrated the integration to version two
+          of their API.
+        </p>
+        <p>
+          The journey covers location-aware airport and lounge search, payment through Stripe Checkout
+          with webhooks and Apple Pay, issuing and syncing the e-pass, and a shareable PDF pass.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Modernised the stack</h3>
+        <p>
+          Upgraded the legacy app to current Expo and React Native releases, so it builds and
+          passes review on current iOS and Android. I work across the whole product: the React Native
+          app, the Ruby on Rails and GraphQL API, background jobs and Heroku hosting.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Delivered the surrounding product features</h3>
+        <ul class="caseList">
+          <li>In-app chat between members sharing a pass</li>
+          <li>Digital wallet, transaction history and access history</li>
+          <li>QR code generation for lounge entry</li>
+          <li>Push notifications</li>
+          <li>Stripe payments and webhook handling</li>
+          <li>Sign-in with SMS one-time passcodes, migrated from Twilio to Telnyx, plus email verification</li>
+          <li>Access requests, ratings and disputes, and member profiles with privacy consent</li>
+          <li>A points-based rewards system run by background jobs</li>
+          <li>GraphQL API extensions, with REST endpoints and webhooks for Stripe, DragonPass and Telnyx</li>
+        </ul>
+        <p style="margin-top:10px">
+          I also contribute to the internal support portal used to run the service, error monitoring and
+          analytics (Sentry, Rollbar, Mixpanel), and scenario tests for the payment flows.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Rebuilt the public website</h3>
+        <p>
+          Moving to Telnyx required a 10DLC registration campaign, which in turn required a legitimate
+          public website rather than a bare signup page. The site is served from the Rails backend on
+          Heroku, so I built it there: a home page, an about page and a signup page.
+        </p>
+      </div>
+
+      <div class="caseBlock">
+        <h3>Owned release and compliance</h3>
+        <p>
+          I handle the full release path myself — TestFlight, App Store Connect and Google Play Console,
+          store listings, review responses and compliance declarations, along with push notification
+          certificates, merchant identifiers and Stripe dashboard configuration.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== DECISIONS ===================== -->
+    <section class="caseSection" aria-label="Decisions and trade-offs">
+      <h2>Decisions and trade-offs</h2>
+
+      <div class="decision">
+        <h4>Arguing against a requested feature</h4>
+        <p>
+          The stakeholders wanted an in-app switch letting users turn push notifications off. I argued
+          against it. In this product, chat between two people arranging a lounge handover depends on
+          push: if one side silences notifications, the other sends messages into a void and the
+          handover quietly fails. The user would experience that as the product being broken.
+        </p>
+        <p class="alt">
+          I made the case and it was accepted. I would rather raise this kind of objection early than
+          build something I expect to generate support problems.
+        </p>
+      </div>
+
+      <div class="decision">
+        <h4>Extending the existing codebase rather than rewriting it</h4>
+        <p>
+          Inheriting an unfamiliar codebase makes a rewrite tempting. I chose to work within the existing
+          Rails and GraphQL structure instead, learning it as I went.
+        </p>
+        <p class="alt">
+          A rewrite would have been slower, riskier, and would have discarded working behaviour I did not
+          yet fully understand. Shipping features mattered more than working in a stack I already knew.
+        </p>
+      </div>
+
+      <div class="decision">
+        <h4>Context API rather than Redux</h4>
+        <p>
+          The application's shared state is modest — session, user profile, and a small amount of cached
+          data — so React's Context API covers it without additional dependencies or boilerplate.
+          Persistence is handled with AsyncStorage.
+        </p>
+        <p class="alt">
+          Redux is the more common choice at larger scale, and I have used it in personal projects. For
+          this application it would have added structure the product did not need.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== RESULT ===================== -->
+    <section class="caseSection" aria-label="Result">
+      <h2>Where it stands</h2>
+      <div class="caseCopy">
+        <p>
+          The application is feature-complete and in pre-launch testing, with both store listings
+          prepared. I have been the only developer on it throughout, working directly with the
+          owner and business partners, providing demos and progress reviews, and continuing to maintain
+          it after the company restructured and my engagement moved to a contract basis.
+        </p>
+      </div>
+
+      <div class="limits" style="margin-top:20px">
+        <h3>Worth stating plainly</h3>
+        <ul>
+          <li>The product has not launched publicly yet, so I cannot point to user numbers or production
+            metrics.</li>
+          <li>The team had no formal code review, sprint process or QA function. I managed branches, pull
+            requests, CircleCI failures and Jest and RSpec test fixes myself, but that is self-imposed
+            discipline rather than an established team process.</li>
+          <li>The backend is Rails, which I learned on this project rather than arriving with.</li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="caseNav" aria-label="More work">
+      <a class="btn" href="./index.html#projects">All projects</a>
+      <a class="btn" href="./maintimizer.html">MaintiMizer case study</a>
+      <a class="btn" href="./scripture-memory-stars.html">Scripture Memory Stars</a>
+      <a class="btn" href="./index.html#contact">Get in touch</a>
+    </nav>
+
+  </main>
+</body>
+</html>

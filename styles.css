@@ -703,3 +703,12 @@ html,body{height:100%}
   max-width:340px;
   margin:0 auto;
 }
+
+/* Phone: keep project labels on one line where possible; if a label still
+   wraps, keep it snug with even padding instead of a stretched pill. */
+@media (max-width:560px){
+  .pBadge{font-size:.7rem;letter-spacing:.02em;padding:5px 9px;line-height:1.45;max-width:100%}
+}
+@media (max-width:380px){
+  .pBadge{font-size:.64rem;letter-spacing:.01em;padding:5px 8px}
+}

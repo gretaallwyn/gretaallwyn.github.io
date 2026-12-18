@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>MaintiMizer Mobile — Case Study | Greta Allwyn</title>
-  <meta name="description" content="Extending an enterprise CMMS mobile application: work request workflows, barcode scanning, and an inventory module built end to end against legacy SOAP services." />
+  <meta name="description" content="Extending an enterprise CMMS mobile application: work request workflows, barcode scanning, and an inventory module built end to end." />
   <link rel="stylesheet" href="./styles.css?v=20261217b" />
 </head>
 <body>
@@ -45,7 +45,7 @@
         <div style="text-align:center">
           <div style="font-size:2.6rem;line-height:1">🏭</div>
           <p class="muted" style="margin-top:12px;font-size:.95rem">
-            React Native · Expo<br />SOAP / ASMX integration
+            React Native · Expo<br />Enterprise API integration
           </p>
         </div>
       </aside>
@@ -63,8 +63,7 @@
       <ul>
         <li><b>Work Request module:</b> extended from create-and-view to the full lifecycle, with photo and document attachments.</li>
         <li><b>Inventory module:</b> designed and built end to end: part search and details, stockrooms, issue and receive, and physical count, with barcode and QR scanning.</li>
-        <li><b>Work Order module</b> (in development): hours, notes, parts, attachments, scanning and in-app voice dictation.</li>
-        <li><b>Microsoft Entra ID sign-in</b> alongside the existing login.</li>
+        <li><b>Work Order module</b> (in development, the largest module): create work orders or convert work requests into them, track open work orders and PMs, search by work order or equipment, and record labor hours, notes, parts and attachments, with scanning and voice dictation.</li>
         <li><b>Modernised the app</b> to current Expo and React Native releases, and own iOS and Android releases.</li>
       </ul>
     </section>
@@ -87,7 +86,7 @@
         <p>
           MaintiMizer is a CMMS and EAM platform — computerised maintenance management — used by
           manufacturing companies to track assets, maintenance work and spare parts. The main product is
-          a long-established web application built on VB.NET and ASP.NET over Microsoft SQL Server.
+          a long-established web platform.
         </p>
         <p>
           The mobile application was a much smaller companion piece. When I took it on it could create a
@@ -107,9 +106,9 @@
             corrected or withdrawn, so mistakes had to be fixed on the desktop product.</li>
           <li><strong>No inventory access at all.</strong> Stores and parts work — the most
             movement-heavy part of a maintenance operation — was desktop only.</li>
-          <li><strong>A legacy service boundary.</strong> The mobile client talks to the enterprise
-            platform over existing SOAP / ASMX services, which are strict about shape and unforgiving
-            about error reporting.</li>
+          <li><strong>An established service layer.</strong> The app works through the platform's
+            existing web services, which are strict about request shape and give little detail when
+            something fails.</li>
           <li><strong>No documentation, again.</strong> As with the other product, I worked from the
             source and from the behaviour of the running system.</li>
         </ul>
@@ -153,29 +152,33 @@
       </div>
 
       <div class="caseBlock">
-        <h3>Integrated with the enterprise SOAP services</h3>
+        <h3>Integrated with the platform's services</h3>
         <p>
-          My role is the mobile front end. The backend team provides the SOAP / ASMX services, and I
-          integrate them: building the XML requests, parsing the responses, and working with the
-          backend team to establish whether a failure came from the mobile client, the request shape
-          or the service itself.
-        </p>
-      </div>
-
-      <div class="caseBlock">
-        <h3>Added Microsoft sign-in</h3>
-        <p>
-          Microsoft Entra ID single sign-on sits alongside the existing login. The app checks whether
-          each customer's server supports it, and only offers the Microsoft button where it does.
+          My role is the mobile front end. The backend team provides the platform's web services and I
+          integrate them into the app: building the requests, handling the responses, and working with
+          the backend team to pin down whether an issue sits in the app, the request or the service.
+          The platform is now moving to REST APIs, and the mobile app will move with it.
         </p>
       </div>
 
       <div class="caseBlock">
         <h3>Building the Work Order module</h3>
         <p>
-          Now in development: work order search and detail, labour hours, notes, parts and attachments,
-          scanning, and in-app voice dictation for notes, so engineers can record work without typing.
+          The largest module in the app, now in development. It brings the day-to-day work order cycle
+          to the phone:
         </p>
+        <ul>
+          <li><strong>Create and convert</strong>: create a work order, or review a work request and
+            convert it into one.</li>
+          <li><strong>Open work</strong>: work orders and PMs assigned to you or to everyone, filtered by
+            department, building, room, category and priority.</li>
+          <li><strong>Search</strong>: find work orders by number or by equipment.</li>
+          <li><strong>Labor hours</strong>: regular, overtime and double-time entries, matching the
+            web product's Labor page.</li>
+          <li><strong>Notes, parts and attachments</strong>: notes with in-app voice dictation, parts
+            with advanced part search, and photos and documents from the camera or files.</li>
+          <li><strong>Scanning</strong>: barcode and QR scanning to find equipment and parts.</li>
+        </ul>
       </div>
 
       <div class="caseBlock">
@@ -199,19 +202,6 @@
     <!-- ===================== DECISIONS ===================== -->
     <section class="caseSection" aria-label="Decisions and trade-offs">
       <h2>Decisions and trade-offs</h2>
-
-      <div class="decision">
-        <h4>Building against the existing SOAP services rather than asking for new APIs</h4>
-        <p>
-          The inventory module could have been simpler to build against a purpose-made REST API. I built
-          it against the services the platform already exposed.
-        </p>
-        <p class="alt">
-          New endpoints would have meant changes to a long-established enterprise product used by paying
-          customers, with the regression risk that carries. Working within the existing contract kept the
-          change contained to the mobile client.
-        </p>
-      </div>
 
       <div class="decision">
         <h4>Barcode scanning as a first-class input, not a convenience</h4>
@@ -254,17 +244,6 @@
           operation closed and my engagement moved to a contract, and again after the business was
           acquired and merged into Celsus Software.
         </p>
-      </div>
-
-      <div class="limits" style="margin-top:20px">
-        <h3>Worth stating plainly</h3>
-        <ul>
-          <li>This is a B2B product behind customer login, so the demo shows my own test environment
-            rather than live customer data.</li>
-          <li>I cannot publish customer names, deployment numbers or usage figures.</li>
-          <li>My work is the mobile front end. The backend services and the enterprise platform are
-            built by the backend team.</li>
-        </ul>
       </div>
     </section>
 

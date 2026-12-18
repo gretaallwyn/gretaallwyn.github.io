@@ -35,7 +35,6 @@
           documentation or handover, and have owned the whole product since: app, API and hosting.
         </p>
         <div class="ctaRow">
-          <a class="btn" href="https://www.loungelinked.com" target="_blank" rel="noopener noreferrer">Visit the website</a>
           <a class="btn primary" href="#demo">Watch the demo</a>
         </div>
       </div>
@@ -60,7 +59,7 @@
       <h2>Key contributions</h2>
       <ul>
         <li><b>Took over an undocumented product</b> with no handover and became its sole developer across the React Native app, Rails / GraphQL API and Heroku.</li>
-        <li><b>Built the DragonPass purchase journey end to end</b>, including the vendor relationship, Stripe payments, Apple Pay and the move to their v2 API.</li>
+        <li><b>Built the DragonPass purchase journey end to end</b>, including the technical work with DragonPass, Stripe payments, Apple Pay and the move to their v2 API.</li>
         <li><b>Modernised the app</b> to current Expo and React Native releases.</li>
         <li><b>Extended sign-in, the GraphQL API and the pass-sharing features</b>, and moved SMS codes from Twilio to Telnyx.</li>
         <li><b>Own the releases</b> on both stores, plus Stripe, push notification and CI configuration.</li>
@@ -88,10 +87,10 @@
           no architecture notes, no handover and no design files.
         </p>
         <p>
-          I was the only mobile developer on the project. The senior developer and programming head
-          worked on the company's other product and did not know this codebase, so there was nobody to
-          ask. This was also before general-purpose AI assistants were available, so investigation meant
-          reading the code, running the app, and searching for answers one at a time.
+          I was the only developer on the project. The wider team was focused on the company's other
+          product, so I worked independently from the start: running the app, reading the code and
+          building up an understanding of each flow myself. This was before AI coding assistants were
+          widely available, so that understanding came entirely from the code and the running system.
         </p>
       </div>
     </section>
@@ -106,8 +105,8 @@
           <li><strong>Lost third-party access.</strong> Credentials for several external services had
             gone with previous developers. One Google account had been closed for inactivity and had to
             be rebuilt rather than recovered.</li>
-          <li><strong>An unfamiliar backend.</strong> The API was Ruby on Rails with Apollo GraphQL.
-            I had not worked with Rails before.</li>
+          <li><strong>A new stack.</strong> The API was Ruby on Rails with Apollo GraphQL, which I
+            picked up on the job while continuing to ship features.</li>
           <li><strong>Requirements arrived verbally.</strong> There were no written specifications or
             designs. I gathered requirements directly from the business stakeholders, then produced the
             screen designs, flows and written documentation myself.</li>
@@ -145,10 +144,10 @@
           error states.
         </p>
         <p>
-          My employer did not have a relationship in place with DragonPass, so I established one. I
-          contacted them directly, arranged the calls, worked through their API documentation myself and
-          resolved behaviour questions with their team. I later migrated the integration to version two
-          of their API.
+          The business partnership with DragonPass was already in place; the technical side was mine to
+          lead. I set up the development calls with their team, worked through the API documentation and
+          resolved integration questions with them directly. I later migrated the integration to version
+          two of their API.
         </p>
         <p>
           The journey covers location-aware airport and lounge search, payment through Stripe Checkout
@@ -159,7 +158,7 @@
       <div class="caseBlock">
         <h3>Modernised the stack</h3>
         <p>
-          Upgraded the legacy app to current Expo and React Native releases, so it builds and
+          Upgraded the app to current Expo and React Native releases, so it builds and
           passes review on current iOS and Android. I work across the whole product: the React Native
           app, the Ruby on Rails and GraphQL API, background jobs and Heroku hosting.
         </p>
@@ -179,17 +178,16 @@
           <li>GraphQL API extensions, with REST endpoints and webhooks for Stripe, DragonPass and Telnyx</li>
         </ul>
         <p style="margin-top:10px">
-          I also contribute to the internal support portal used to run the service, error monitoring and
+          I also contribute to error monitoring and
           analytics (Sentry, Rollbar, Mixpanel), and scenario tests for the payment flows.
         </p>
       </div>
 
       <div class="caseBlock">
-        <h3>Rebuilt the public website</h3>
+        <h3>Built the 10DLC landing page</h3>
         <p>
-          Moving to Telnyx required a 10DLC registration campaign, which in turn required a legitimate
-          public website rather than a bare signup page. The site is served from the Rails backend on
-          Heroku, so I built it there: a home page, an about page and a signup page.
+          Moving SMS codes to Telnyx required 10DLC registration, which needed a proper public landing
+          page, so I built one on the Rails backend.
         </p>
       </div>
 
@@ -198,7 +196,8 @@
         <p>
           I handle the full release path myself — TestFlight, App Store Connect and Google Play Console,
           store listings, review responses and compliance declarations, along with push notification
-          certificates, merchant identifiers and Stripe dashboard configuration.
+          certificates, merchant identifiers and Stripe dashboard configuration. I also run the
+          engineering workflow: branches and pull requests, CircleCI, and Jest and RSpec tests.
         </p>
       </div>
     </section>
@@ -208,16 +207,16 @@
       <h2>Decisions and trade-offs</h2>
 
       <div class="decision">
-        <h4>Arguing against a requested feature</h4>
+        <h4>Recommending against a requested feature</h4>
         <p>
-          The stakeholders wanted an in-app switch letting users turn push notifications off. I argued
-          against it. In this product, chat between two people arranging a lounge handover depends on
-          push: if one side silences notifications, the other sends messages into a void and the
-          handover quietly fails. The user would experience that as the product being broken.
+          Stakeholders asked for an in-app switch to turn off push notifications. I recommended against
+          it: chat between two members arranging a lounge handover relies on push, so if one side
+          silences it, messages go unseen and the handover fails, which users would read as the
+          product being broken.
         </p>
         <p class="alt">
-          I made the case and it was accepted. I would rather raise this kind of objection early than
-          build something I expect to generate support problems.
+          The recommendation was accepted. Raising this kind of concern early costs far less than
+          handling the support problems later.
         </p>
       </div>
 
@@ -232,19 +231,6 @@
           yet fully understand. Shipping features mattered more than working in a stack I already knew.
         </p>
       </div>
-
-      <div class="decision">
-        <h4>Context API rather than Redux</h4>
-        <p>
-          The application's shared state is modest — session, user profile, and a small amount of cached
-          data — so React's Context API covers it without additional dependencies or boilerplate.
-          Persistence is handled with AsyncStorage.
-        </p>
-        <p class="alt">
-          Redux is the more common choice at larger scale, and I have used it in personal projects. For
-          this application it would have added structure the product did not need.
-        </p>
-      </div>
     </section>
 
     <!-- ===================== RESULT ===================== -->
@@ -253,22 +239,10 @@
       <div class="caseCopy">
         <p>
           The application is feature-complete and in pre-launch testing, with both store listings
-          prepared. I have been the only developer on it throughout, working directly with the
+          prepared, so there are no public user numbers yet. I have been the only developer on it throughout, working directly with the
           owner and business partners, providing demos and progress reviews, and continuing to maintain
           it after the company restructured and my engagement moved to a contract basis.
         </p>
-      </div>
-
-      <div class="limits" style="margin-top:20px">
-        <h3>Worth stating plainly</h3>
-        <ul>
-          <li>The product has not launched publicly yet, so I cannot point to user numbers or production
-            metrics.</li>
-          <li>The team had no formal code review, sprint process or QA function. I managed branches, pull
-            requests, CircleCI failures and Jest and RSpec test fixes myself, but that is self-imposed
-            discipline rather than an established team process.</li>
-          <li>The backend is Rails, which I learned on this project rather than arriving with.</li>
-        </ul>
       </div>
     </section>
 
